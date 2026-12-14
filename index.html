@@ -280,6 +280,109 @@ main>.hero.wrap h1 .h1-sub{display:block;font-size:.5em;line-height:1.32;letter-
 @font-face{font-family:"Paperlogy";font-weight:400;font-style:normal;font-display:swap;src:url("https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-4Regular.woff2") format("woff2")}
 @font-face{font-family:"Paperlogy";font-weight:700;font-style:normal;font-display:swap;src:url("https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-7Bold.woff2") format("woff2")}
 .brand{font-family:"Paperlogy","Pretendard Variable",Pretendard,"Malgun Gothic",sans-serif;font-weight:700;letter-spacing:-.02em}
+
+/* Top Rolling Ticker Banner */
+.top-ticker {
+  background: #0f1115;
+  color: #f1f3f5;
+  font-family: "Paperlogy", "Pretendard Variable", Pretendard, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  height: 38px;
+  overflow: hidden;
+  position: relative;
+  z-index: 100;
+  border-bottom: 1px solid #e5e7eb;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+.top-ticker.is-light {
+  background: #ffffff;
+  color: #111827;
+}
+.top-ticker-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+  position: relative;
+}
+.top-ticker-track {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.top-ticker-item {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: inherit;
+  text-decoration: none;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  pointer-events: none;
+  text-align: center;
+}
+.top-ticker-item.active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+.top-ticker-badge {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.14);
+  color: #fff;
+  white-space: nowrap;
+}
+.top-ticker.is-light .top-ticker-badge {
+  background: #111827;
+  color: #ffffff;
+}
+.top-ticker-text {
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.top-ticker-link {
+  font-size: 12px;
+  color: #c5d4eb;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  white-space: nowrap;
+}
+.top-ticker.is-light .top-ticker-link {
+  color: #0284c7;
+}
+@media (max-width: 600px) {
+  .top-ticker {
+    height: 36px;
+    font-size: 12px;
+  }
+  .top-ticker-badge {
+    display: none;
+  }
+  .top-ticker-text {
+    font-size: 11.5px;
+  }
+  .top-ticker-link {
+    font-size: 11px;
+  }
+}
+
 </style>
 <meta name="google-site-verification" content="JAUnOoTRpaMYYaCgUPmKnvIZRqEFL4G1hkqJhHRhaAw" />
 <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
@@ -287,6 +390,24 @@ main>.hero.wrap h1 .h1-sub{display:block;font-size:.5em;line-height:1.32;letter-
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"지퍼백제작 최소 수량은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"의류·일반 작업은 3,000장부터 견적이 잡힙니다. 병원·한의원처럼 약봉투로 쓰는 곳은 5,000장 기준으로 안내드립니다. 규격과 제작 조건에 따라 달라질 수 있습니다."}},{"@type":"Question","name":"폴리백인쇄는 몇 도까지 가능한가요?","acceptedAnswer":{"@type":"Answer","text":"1도 블랙 동판인쇄가 주력입니다. 2도 이상도 가능하지만 색이 늘면 동판과 인쇄 준비가 함께 늘어나서 제작 수량과 같이 상담합니다. 투명 원단 위에서는 검정과 흰색 계열을 먼저 권합니다."}},{"@type":"Question","name":"견적 문의 시 무엇을 공유해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"원하는 지퍼백의 가로·세로 사이즈, 제작 수량, 인쇄 색상 및 디자인 파일 보유 여부를 알려주시면 상담에 도움이 됩니다."}},{"@type":"Question","name":"제작 기간은 얼마나 걸리나요?","acceptedAnswer":{"@type":"Answer","text":"첫 제작 시 동판 제작 기간을 포함해 10~15일 정도 소요됩니다. 제작 일정에 따라 달라질 수 있습니다."}},{"@type":"Question","name":"동판비는 언제 다시 발생하나요?","acceptedAnswer":{"@type":"Answer","text":"기존 동판을 사용할 수 있는 동일한 사이즈와 디자인으로 재주문하면 추가 동판비가 발생하지 않습니다. 지퍼백 사이즈나 디자인을 변경하면 동판을 새로 제작해야 합니다."}}]}</script>
 </head>
 <body>
+
+<aside class="top-ticker" id="topTicker" aria-label="주요 안내 배너">
+  <div class="top-ticker-wrap">
+    <div class="top-ticker-track" id="topTickerTrack">
+      <a class="top-ticker-item active" data-theme="dark" href="http://pf.kakao.com/_mCxjJT/chat" target="_blank" rel="noopener noreferrer">
+        <span class="top-ticker-badge">PARTNER</span>
+        <span class="top-ticker-text">해외 · 국내 패션업계 지퍼백 협력 파트너</span>
+        <span class="top-ticker-link">카카오톡 문의 ↗</span>
+      </a>
+      <a class="top-ticker-item" data-theme="light" href="http://pf.kakao.com/_mCxjJT/chat" target="_blank" rel="noopener noreferrer">
+        <span class="top-ticker-badge">KAKAO</span>
+        <span class="top-ticker-text">카카오톡 '청년지퍼백공장' 1:1 견적 문의하기</span>
+        <span class="top-ticker-link">채팅 바로가기 ↗</span>
+      </a>
+    </div>
+  </div>
+</aside>
+
 <header class="wrap nav"><a class="brand" href="#top">청년지퍼백공장<small>APPAREL PACKAGING PARTNER</small></a><button type="button" class="mobile-menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="메뉴 열기"><span></span><span></span><span></span></button><nav class="navlinks" id="site-menu"><a href="#product">핵심제품</a><a href="#portfolio">제작 포트폴리오</a><a href="#journal">제작저널</a><a href="#process">제작 안내</a><a class="nav-quote" href="#contact">제작 견적 문의 ↗</a></nav></header>
 <main id="top">
 <section class="wrap hero"><div><div class="eyebrow">Z I P P E R B A G _ F A C T O R Y</div><h1>청년지퍼백공장<span class="h1-sub">지퍼백제작·인쇄 전문 공장</span></h1><p>국내외 브랜드 지퍼폴리백 제작 파트너</p><div class="actions"><a class="btn dark" href="#contact">제작 견적 문의 ↗</a><a class="btn" href="https://www.instagram.com/zipperbag.official/" target="_blank" rel="noopener noreferrer">제품 샘플보기</a></div></div><div class="visual" aria-label="의류 지퍼폴리백 스튜디오 룩북">
@@ -470,4 +591,20 @@ main>.hero.wrap h1 .h1-sub{display:block;font-size:.5em;line-height:1.32;letter-
   });
 })();
 </script>
+
+<script>
+(function(){
+  var ticker = document.getElementById("topTicker");
+  var items = document.querySelectorAll(".top-ticker-item");
+  if (!ticker || !items || items.length <= 1) return;
+  var idx = 0;
+  setInterval(function(){
+    items[idx].classList.remove("active");
+    idx = (idx + 1) % items.length;
+    items[idx].classList.add("active");
+    ticker.classList.toggle("is-light", items[idx].dataset.theme === "light");
+  }, 3800);
+})();
+</script>
+
 </body></html>
