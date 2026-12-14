@@ -362,7 +362,21 @@ h1,h2,h3,p,li,dd,dt,td,th,summary,figcaption,.card p,.cmp td{word-break:keep-all
 .dock .btn{padding:11px 15px;font-size:14px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
-</head>
+<style id="relg-style">
+.relg{margin:44px 0 0;padding:32px 0 0;border-top:1px solid #e2e7ec}
+.relg-k{margin:0;font-size:10.5px;line-height:1.5;letter-spacing:.15em;text-transform:uppercase;color:#123f78;font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.relg-h{margin:9px 0 0;font-size:clamp(19px,2.2vw,23px);line-height:1.34;letter-spacing:-.042em;font-weight:700;color:#171917;word-break:keep-all}
+.relg-lead{margin:8px 0 0;font-size:13.5px;line-height:1.68;color:#5d645e;word-break:keep-all}
+.relg-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+@media (min-width:700px){.relg-list{grid-template-columns:1fr 1fr}}
+.relg-list li{margin:0}
+.relg-a{display:block;height:100%;padding:15px 16px 16px;border:1px solid #e2e7ec;background:#fff;text-decoration:none;color:inherit;transition:border-color .15s ease}
+.relg-a:hover,.relg-a:focus-visible{border-color:#168cc8}
+.relg-tag{display:block;font-size:10px;line-height:1.5;letter-spacing:.1em;text-transform:uppercase;color:#123f78;font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.relg-t{display:block;margin:6px 0 0;font-size:15px;line-height:1.45;letter-spacing:-.032em;font-weight:700;color:#171917;word-break:keep-all}
+.relg-d{display:block;margin:5px 0 0;font-size:12.5px;line-height:1.62;color:#5d645e;word-break:keep-all}
+@media (max-width:620px){.relg{margin-top:34px;padding-top:26px}.relg-a{padding:14px 14px 15px}}
+</style></head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
 
@@ -541,7 +555,20 @@ h1,h2,h3,p,li,dd,dt,td,th,summary,figcaption,.card p,.cmp td{word-break:keep-all
     </div>
   </section>
 
-  <section class="sec" id="source" aria-labelledby="source-title">
+    <div class="wrap">
+<section class="relg" id="related" aria-labelledby="relg-title">
+<p class="relg-k">RELATED GUIDES</p>
+<h2 class="relg-h" id="relg-title">함께 보면 좋은 제작 가이드</h2>
+<p class="relg-lead">이 글에서 다룬 내용을 더 자세히 쓴 페이지들입니다.</p>
+<ul class="relg-list">
+<li><a class="relg-a" href="https://www.zipperbag.net/apparel-zipperbag.html"><span class="relg-tag">의류 지퍼백 기준</span><span class="relg-t">0.1t 투명 LDPE, 3,000장부터</span><span class="relg-d">원단·두께·인쇄·타공 위치를 사양으로 정리한 기준 페이지</span></a></li>
+<li><a class="relg-a" href="https://www.zipperbag.net/fashion.html"><span class="relg-tag">의류 제작 사례</span><span class="relg-t">의류 지퍼백 제작 사례 15건</span><span class="relg-d">실제 인쇄와 규격을 사진으로 확인하는 사례 모음</span></a></li>
+<li><a class="relg-a" href="https://www.zipperbag.net/journal-season-size-taping.html"><span class="relg-tag">시즌·타공</span><span class="relg-t">28×38·35×45와 타공</span><span class="relg-d">시즌마다 규격을 바꿀지 정하는 기준</span></a></li>
+<li><a class="relg-a" href="https://www.zipperbag.net/journal-zipperbag-printing.html"><span class="relg-tag">인쇄·동판</span><span class="relg-t">동판비와 소량제작 기준</span><span class="relg-d">동판이 다시 붙는 조건과 3,000·5,000장 수량 기준</span></a></li>
+</ul>
+</section>
+  </div>
+<section class="sec" id="source" aria-labelledby="source-title">
     <div class="wrap">
       <div class="rail">
         <p class="eyebrow">SOURCE</p>

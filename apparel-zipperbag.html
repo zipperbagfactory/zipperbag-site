@@ -488,7 +488,21 @@ figure{margin:0}
   *{transition:none!important}
 }
 </style>
-</head>
+<style id="relg-style">
+.relg{margin:44px 0 0;padding:32px 0 0;border-top:1px solid #e2e7ec}
+.relg-k{margin:0;font-size:10.5px;line-height:1.5;letter-spacing:.15em;text-transform:uppercase;color:#123f78;font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.relg-h{margin:9px 0 0;font-size:clamp(19px,2.2vw,23px);line-height:1.34;letter-spacing:-.042em;font-weight:700;color:#171917;word-break:keep-all}
+.relg-lead{margin:8px 0 0;font-size:13.5px;line-height:1.68;color:#5d645e;word-break:keep-all}
+.relg-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+@media (min-width:700px){.relg-list{grid-template-columns:1fr 1fr}}
+.relg-list li{margin:0}
+.relg-a{display:block;height:100%;padding:15px 16px 16px;border:1px solid #e2e7ec;background:#fff;text-decoration:none;color:inherit;transition:border-color .15s ease}
+.relg-a:hover,.relg-a:focus-visible{border-color:#168cc8}
+.relg-tag{display:block;font-size:10px;line-height:1.5;letter-spacing:.1em;text-transform:uppercase;color:#123f78;font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.relg-t{display:block;margin:6px 0 0;font-size:15px;line-height:1.45;letter-spacing:-.032em;font-weight:700;color:#171917;word-break:keep-all}
+.relg-d{display:block;margin:5px 0 0;font-size:12.5px;line-height:1.62;color:#5d645e;word-break:keep-all}
+@media (max-width:620px){.relg{margin-top:34px;padding-top:26px}.relg-a{padding:14px 14px 15px}}
+</style></head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
 
@@ -997,7 +1011,22 @@ figure{margin:0}
   </section>
 
   <!-- CTA -->
-  <section class="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+<section class="relg" id="related" aria-labelledby="relg-title">
+<p class="relg-k">RELATED GUIDES</p>
+<h2 class="relg-h" id="relg-title">관련 실무 가이드</h2>
+<p class="relg-lead">의류 지퍼백 발주 전에 읽어 두면 좋은 글입니다.</p>
+<ul class="relg-list">
+<li><a class="relg-a" href="https://www.zipperbag.net/journal-sweatshirt-bag-size.html"><span class="relg-tag">맨투맨</span><span class="relg-t">30×40과 35×45 비교</span><span class="relg-d">맨투맨 하나를 두 규격에 넣어 본 결과</span></a></li>
+<li><a class="relg-a" href="https://www.zipperbag.net/journal-street-boxy-fit-3650.html"><span class="relg-tag">박시핏</span><span class="relg-t">36×50cm 포장</span><span class="relg-d">박시핏이 접히는 규격</span></a></li>
+<li><a class="relg-a" href="https://www.zipperbag.net/journal-kids-apparel-bag-size.html"><span class="relg-tag">유아동복</span><span class="relg-t">25×30·25×35·30×35</span><span class="relg-d">유아동복 규격 세 가지를 쓰는 이유</span></a></li>
+<li><a class="relg-a" href="https://www.zipperbag.net/journal-season-size-taping.html"><span class="relg-tag">시즌·타공</span><span class="relg-t">28×38·35×45와 타공</span><span class="relg-d">시즌마다 규격을 바꿀지 정하는 기준</span></a></li>
+<li><a class="relg-a" href="https://www.zipperbag.net/journal-pp-vs-pe-apparel.html"><span class="relg-tag">원단</span><span class="relg-t">PP와 PE 차이</span><span class="relg-d">의류 지퍼백에 PE를 쓰는 이유</span></a></li>
+<li><a class="relg-a" href="https://www.zipperbag.net/journal-apparel-logo.html"><span class="relg-tag">로고 위치</span><span class="relg-t">의류폴리백 인쇄 로고 위치</span><span class="relg-d">가운데·아래·측면 중 어디에 넣을지</span></a></li>
+</ul>
+</section>
+  </div>
+<section class="cta" aria-labelledby="cta-title">
     <div class="wrap">
       <p class="eyebrow">GET A QUOTE</p>
       <h2 id="cta-title">사이즈·수량·인쇄 색, 세 줄이면 견적이 나옵니다</h2>

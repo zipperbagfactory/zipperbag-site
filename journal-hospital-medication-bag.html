@@ -376,7 +376,21 @@ h1,h2,h3,p,li,dd,dt,td,th,summary,figcaption,.card p,.cmp td{word-break:keep-all
 .dock .btn{padding:11px 15px;font-size:14px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
-</head>
+<style id="relg-style">
+.relg{margin:44px 0 0;padding:32px 0 0;border-top:1px solid #e2e7ec}
+.relg-k{margin:0;font-size:10.5px;line-height:1.5;letter-spacing:.15em;text-transform:uppercase;color:#123f78;font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.relg-h{margin:9px 0 0;font-size:clamp(19px,2.2vw,23px);line-height:1.34;letter-spacing:-.042em;font-weight:700;color:#171917;word-break:keep-all}
+.relg-lead{margin:8px 0 0;font-size:13.5px;line-height:1.68;color:#5d645e;word-break:keep-all}
+.relg-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+@media (min-width:700px){.relg-list{grid-template-columns:1fr 1fr}}
+.relg-list li{margin:0}
+.relg-a{display:block;height:100%;padding:15px 16px 16px;border:1px solid #e2e7ec;background:#fff;text-decoration:none;color:inherit;transition:border-color .15s ease}
+.relg-a:hover,.relg-a:focus-visible{border-color:#168cc8}
+.relg-tag{display:block;font-size:10px;line-height:1.5;letter-spacing:.1em;text-transform:uppercase;color:#123f78;font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.relg-t{display:block;margin:6px 0 0;font-size:15px;line-height:1.45;letter-spacing:-.032em;font-weight:700;color:#171917;word-break:keep-all}
+.relg-d{display:block;margin:5px 0 0;font-size:12.5px;line-height:1.62;color:#5d645e;word-break:keep-all}
+@media (max-width:620px){.relg{margin-top:34px;padding-top:26px}.relg-a{padding:14px 14px 15px}}
+</style></head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
 
@@ -573,7 +587,20 @@ h1,h2,h3,p,li,dd,dt,td,th,summary,figcaption,.card p,.cmp td{word-break:keep-all
     </div>
   </section>
 
-  <section class="sec" id="source" aria-labelledby="source-title">
+    <div class="wrap">
+<section class="relg" id="related" aria-labelledby="relg-title">
+<p class="relg-k">RELATED GUIDES</p>
+<h2 class="relg-h" id="relg-title">함께 보면 좋은 병원 약봉투 가이드</h2>
+<p class="relg-lead">비슷한 상황에서 다른 쪽을 고를 때 참고할 기준입니다.</p>
+<ul class="relg-list">
+<li><a class="relg-a" href="https://www.zipperbag.net/medical.html"><span class="relg-tag">병원·의료기관</span><span class="relg-t">의료업계 지퍼폴리백 제작</span><span class="relg-d">병원·요양병원·한의원 약봉투 제작 안내</span></a></li>
+<li><a class="relg-a" href="https://www.zipperbag.net/journal-nursing-hospital-bag.html"><span class="relg-tag">요양병원</span><span class="relg-t">25×30cm 입원 약 보관</span><span class="relg-d">요양병원에서 약을 한데 모으는 봉투</span></a></li>
+<li><a class="relg-a" href="https://www.zipperbag.net/journal-psychiatric-medication-bag.html"><span class="relg-tag">정신건강의학과</span><span class="relg-t">17×23cm와 20×30cm</span><span class="relg-d">개인 의원 약봉투 규격 선택 기준</span></a></li>
+<li><a class="relg-a" href="https://www.zipperbag.net/journal-korean-medicine-clinic-bag.html"><span class="relg-tag">한의원</span><span class="relg-t">20×25cm와 환약 0.1t</span><span class="relg-d">한의원 약봉투 규격과 두께</span></a></li>
+</ul>
+</section>
+  </div>
+<section class="sec" id="source" aria-labelledby="source-title">
     <div class="wrap">
       <div class="rail">
         <p class="eyebrow">SOURCE</p>
