@@ -285,6 +285,7 @@ h1 em{font-style:normal;color:var(--blue)}
 @media (min-width:900px){.sec{padding:68px 0}.sec .wrap{grid-template-columns:264px minmax(0,1fr);gap:52px;align-items:start}.rail{position:sticky;top:26px}}
 h2{font-size:clamp(21px,5.2vw,28px);line-height:1.32;letter-spacing:-.042em;font-weight:700;margin:11px 0 0;text-wrap:balance}
 h3{font-size:16.5px;font-weight:700;letter-spacing:-.03em;margin:22px 0 0}
+h1,h2,h3,p,li,dd,dt,summary,figcaption{word-break:keep-all;overflow-wrap:break-word}
 .body{min-width:0}
 .body > * + *{margin-top:16px}
 .body p{color:var(--ink-2);margin:0}
@@ -335,7 +336,7 @@ h3{font-size:16.5px;font-weight:700;letter-spacing:-.03em;margin:22px 0 0}
 .faq summary::before{content:"Q";font-family:var(--mono);font-size:10.5px;color:var(--blue);padding-top:5px;font-weight:400}
 .faq summary::after{content:"+";font-family:var(--mono);font-size:15px;color:var(--ink-3);font-weight:400;justify-self:end;line-height:1.3}
 .faq details[open] summary{color:var(--blue)}
-.faq details[open] summary::after{content:"2"}
+.faq details[open] summary::after{content:"−"}
 .faq .a{padding:0 24px 20px 32px;color:var(--ink-2);font-size:14.5px;line-height:1.78;margin:0}
 .src{border-top:1px solid var(--line);margin-top:26px;padding-top:14px;font-size:12.5px;color:var(--ink-3);line-height:1.7}
 .src a{color:var(--ink-3)}
