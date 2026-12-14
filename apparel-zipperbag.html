@@ -82,7 +82,7 @@
       "inLanguage": "ko",
       "description": "의류 쇼핑몰·패션 브랜드 인쇄 지퍼백의 원단, 두께, 인쇄, 타공, 규격, 최소 수량과 납기 안내.",
       "isPartOf": { "@id": "https://www.zipperbag.net/#organization" },
-      "about": { "@id": "https://www.zipperbag.net/apparel-zipperbag.html#product" },
+      "about": { "@id": "https://www.zipperbag.net/apparel-zipperbag.html#service" },
       "breadcrumb": { "@id": "https://www.zipperbag.net/apparel-zipperbag.html#breadcrumb" },
       "primaryImageOfPage": {
         "@type": "ImageObject",
@@ -114,12 +114,25 @@
       ]
     },
     {
-      "@type": "Product",
-      "@id": "https://www.zipperbag.net/apparel-zipperbag.html#product",
+      "@type": "Service",
+      "@id": "https://www.zipperbag.net/apparel-zipperbag.html#service",
       "url": "https://www.zipperbag.net/apparel-zipperbag.html",
       "name": "의류 쇼핑몰 인쇄 지퍼백 (투명 LDPE, 1도 동판인쇄)",
-      "alternateName": ["인쇄 지퍼백", "의류 지퍼백", "의류 폴리백", "로고 인쇄 지퍼백"],
+      "alternateName": [
+        "인쇄 지퍼백",
+        "의류 지퍼백",
+        "의류 폴리백",
+        "로고 인쇄 지퍼백"
+      ],
       "description": "맑은 투명 LDPE 원단에 1도 블랙·화이트 동판인쇄를 넣은 의류 포장용 지퍼백. 두께 0.05t·0.08t·0.1t(의류 제작 주력 0.1t), 최소 3,000장, 상단 우측 타공 추가 비용 없음, 첫 제작 10~15일.",
+      "serviceType": "PE 인쇄 지퍼백 맞춤 제작",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://www.zipperbag.net/#organization",
+        "name": "청년지퍼백공장",
+        "url": "https://www.zipperbag.net/"
+      },
+      "areaServed": "KR",
       "image": [
         "https://www.zipperbag.net/apparel-photos/case-tshirt-in-bag.jpg",
         "https://www.zipperbag.net/apparel-photos/hole-top-right-25x30.jpg",
@@ -128,24 +141,57 @@
         "https://www.zipperbag.net/apparel-photos/print-bold-005t-35x45.jpg",
         "https://www.zipperbag.net/apparel-photos/print-closeup-black.jpg"
       ],
-      "brand": { "@type": "Brand", "name": "청년지퍼백공장" },
-      "manufacturer": { "@id": "https://www.zipperbag.net/#organization" },
-      "material": "LDPE(저밀도 폴리에틸렌), 맑은 투명",
       "category": "포장재 > 지퍼백 > 인쇄 지퍼백",
       "audience": {
         "@type": "BusinessAudience",
         "audienceType": "의류 쇼핑몰·패션 브랜드 MD 및 대표"
       },
       "additionalProperty": [
-        { "@type": "PropertyValue", "name": "원단", "value": "맑은 투명 LDPE (무광·불투명·유백 제작 불가)" },
-        { "@type": "PropertyValue", "name": "두께", "value": "0.05t(기본), 0.08t(중간), 0.1t(주력·고급형)" },
-        { "@type": "PropertyValue", "name": "인쇄", "value": "1도 동판인쇄, 블랙·화이트" },
-        { "@type": "PropertyValue", "name": "최소 제작 수량", "value": "3,000장" },
-        { "@type": "PropertyValue", "name": "타공", "value": "상단 우측, 지퍼 선 아래 원단, 추가 비용 없음" },
-        { "@type": "PropertyValue", "name": "첫 제작 납기", "value": "10~15일 (동판 제작 포함)" },
-        { "@type": "PropertyValue", "name": "추가 요금", "value": "없음" },
-        { "@type": "PropertyValue", "name": "대표 규격", "value": "28×38cm, 32×40cm, 35×45cm, 40×50cm" },
-        { "@type": "PropertyValue", "name": "상담 채널", "value": "카카오톡 채널 '청년지퍼백공장'" }
+        {
+          "@type": "PropertyValue",
+          "name": "원단",
+          "value": "맑은 투명 LDPE (무광·불투명·유백 제작 불가)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "두께",
+          "value": "0.05t(기본), 0.08t(중간), 0.1t(주력·고급형)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "인쇄",
+          "value": "1도 동판인쇄, 블랙·화이트"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "최소 제작 수량",
+          "value": "3,000장"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "타공",
+          "value": "상단 우측, 지퍼 선 아래 원단, 추가 비용 없음"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "첫 제작 납기",
+          "value": "10~15일 (동판 제작 포함)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "추가 요금",
+          "value": "없음"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "대표 규격",
+          "value": "28×38cm, 32×40cm, 35×45cm, 40×50cm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "상담 채널",
+          "value": "카카오톡 채널 '청년지퍼백공장'"
+        }
       ]
     },
     {
