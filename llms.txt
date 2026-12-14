@@ -34,6 +34,13 @@
 - [산업·기관](https://www.zipperbag.net/industry.html): 의료기관·정부기관·산업 부품용 지퍼폴리백 제작 사례
 - [제작저널](https://www.zipperbag.net/journal.html): 의류·산업용 PE 지퍼백 제작과 포장재 선택 기준을 다루는 글 모음
 - [포장재 비교 가이드](https://www.zipperbag.net/packaging-guide.html): 의류포장비닐·PE폴리백·OPP봉투·파우치·더스트백의 차이 비교
+- [지퍼백 사이즈 계산기](https://www.zipperbag.net/size-calculator.html): 접은 옷의 가로·세로·두께로 추천 규격(가로×세로)·두께·타공·최소 수량을 계산하는 무료 도구
+- [로고 AI 도안 가이드](https://www.zipperbag.net/artwork-guide.html): AI·PDF·SVG 전달 형식, 서체 아웃라인, 1도 동판인쇄 기준, 지퍼선·타공을 피한 인쇄 안전 여백
+
+## 제작 도구
+
+- [사이즈 계산기](https://www.zipperbag.net/size-calculator.html): 접은 가로·세로·두께를 넣으면 여유 2cm, 접었을 때 두께, 지퍼 위 날개 1.5cm를 더해 규격을 잡고 실제 제작 규격 중 가장 가까운 값을 보여 줌. 두께·인쇄 색·최소 수량·타공을 함께 정리해 복사 가능
+- [로고 AI 도안 가이드](https://www.zipperbag.net/artwork-guide.html): 벡터 파일과 아웃라인, 이미지 포함 여부, 1도 동판(색 하나에 동판 한 장) 기준, 그라데이션·사진 인쇄 불가, 지퍼 위 날개·지퍼 선 아래 이음부·상단 우측 타공·가장자리 접합부를 피한 인쇄 안전 여백
 
 ## 의류·패션 지퍼백
 

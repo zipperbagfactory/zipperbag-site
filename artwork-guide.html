@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TXR2C9EYRY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TXR2C9EYRY');
+
+  // 견적 문의 진입과 카카오톡 채널 이동을 각각 별도 이벤트로 측정합니다.
+  document.addEventListener('click', function(event) {
+    var target = event.target;
+    var link = target && target.closest ? target.closest('a[href]') : null;
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    var isContactSection = href === '#contact' || href === './#contact' || href === '/#contact';
+    var isKakaoQuote = href.indexOf('pf.kakao.com/_mCxjJT') !== -1;
+    if (!isContactSection && !isKakaoQuote) return;
+    gtag('event', isKakaoQuote ? 'kakao_quote_click' : 'quote_click', {
+      link_text: (link.textContent || '').trim().slice(0, 80),
+      page_path: window.location.pathname,
+      link_url: href
+    });
+  });
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지퍼백 로고 AI 도안 제작·전달 가이드 (1도 동판) | 청년지퍼백공장</title>
+<meta name="description" content="지퍼백 로고 AI 파일 만드는 법부터 전달 형식, 서체 아웃라인, 이미지 포함 여부, 1도 동판인쇄 기준, 지퍼선과 타공을 피한 인쇄 안전 여백까지. 반려되거나 잉크가 묻는 도안 실수를 체크리스트로 정리했습니다.">
+<link rel="canonical" href="https://www.zipperbag.net/artwork-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="지퍼백 로고 AI 도안 보내기 전 체크 가이드 | 청년지퍼백공장">
+<meta property="og:description" content="AI 벡터·서체 아웃라인·이미지 포함 여부부터 1도 동판인쇄 기준, 지퍼선과 타공을 피한 인쇄 안전 여백까지 도안 전달 실무를 정리했습니다.">
+<meta property="og:url" content="https://www.zipperbag.net/artwork-guide.html">
+<meta property="og:site_name" content="청년지퍼백공장">
+<meta property="og:image" content="https://www.zipperbag.net/hero_rolls_final.jpg">
+<meta property="og:image:alt" content="지퍼백 원단 롤이 쌓인 청년지퍼백공장 작업 현장">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="지퍼백 로고 AI 도안 제작·전달 가이드 | 청년지퍼백공장">
+<meta name="twitter:description" content="1도 동판인쇄 기준으로 AI 파일 준비와 인쇄 안전 여백, 반려되는 도안 실수를 정리했습니다.">
+<meta name="twitter:image" content="https://www.zipperbag.net/hero_rolls_final.jpg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"청년지퍼백공장","url":"https://www.zipperbag.net/","description":"브랜드와 쇼핑몰을 위한 PE 지퍼백 제작·인쇄 및 맞춤형 지퍼폴리백 제작 상담","sameAs":["https://blog.naver.com/zipperbagnet","https://blog.naver.com/gugirl77","https://blog.naver.com/zipperbag_net","https://zipperbag.tistory.com/","https://www.instagram.com/zipperbag.official/","http://pf.kakao.com/_mCxjJT"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"지퍼백 로고 AI 도안 제작·전달 방법","description":"1도 동판인쇄로 지퍼백 로고를 인쇄할 때 AI 도안을 준비하고 전달하는 순서입니다.","inLanguage":"ko","datePublished":"2026-12-14","dateModified":"2026-12-14","url":"https://www.zipperbag.net/artwork-guide.html","totalTime":"PT30M","step":[{"@type":"HowToStep","position":1,"name":"로고를 벡터로 준비합니다","text":"AI 파일을 우선으로 하고, 없으면 PDF·SVG 벡터 파일을 보냅니다. 해상도 높은 PNG·JPG는 실제 인쇄 크기에서 선이 살아나는지 확인한 뒤 상담합니다."},{"@type":"HowToStep","position":2,"name":"글자를 윤곽선으로 바꿉니다","text":"서체가 없는 환경에서도 글자 모양이 그대로 남도록 모든 텍스트에 아웃라인(윤곽선)을 적용합니다."},{"@type":"HowToStep","position":3,"name":"이미지를 파일에 포함합니다","text":"이미지를 링크로 걸면 상대 쪽에서 빠지므로, 포함(embed) 상태로 저장합니다."},{"@type":"HowToStep","position":4,"name":"한 색으로 단순화합니다","text":"1도 동판인쇄는 잉크 한 색으로 찍습니다. 사진과 그라데이션은 한 색의 선·면·점으로 다시 그립니다. 색은 블랙 또는 화이트를 고릅니다."},{"@type":"HowToStep","position":5,"name":"지퍼선과 타공을 피해 배치합니다","text":"지퍼 위 날개와 지퍼 선 아래 이음부, 상단 우측 타공 자리, 좌우·하단 가장자리 접합부를 비우고 가운데 로고와 아래 한 줄을 배치합니다."},{"@type":"HowToStep","position":6,"name":"실제 인쇄 크기로 확인한 뒤 전달합니다","text":"실제 크기로 출력해 글자가 읽히는지 확인하고, 로고 파일과 담는 옷 사진, 규격·수량·인쇄 색을 함께 보냅니다."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.zipperbag.net/"},{"@type":"ListItem","position":2,"name":"지퍼백 로고 AI 도안 가이드","item":"https://www.zipperbag.net/artwork-guide.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"로고 파일은 어떤 형식으로 보내야 하나요?","acceptedAnswer":{"@type":"Answer","text":"AI·PDF·SVG 같은 벡터 파일이 가장 좋습니다. 없으면 해상도 높은 PNG나 JPG로 상담하고, 실제 인쇄 크기에서 선이 살아나는지 확인합니다. 글자는 아웃라인으로 바꾸고 이미지는 파일에 포함해 주세요."}},{"@type":"Question","name":"사진이나 그라데이션이 들어간 로고도 인쇄되나요?","acceptedAnswer":{"@type":"Answer","text":"1도 동판인쇄는 잉크 한 색을 판에 새겨 찍는 방식이라 색이 여러 단계로 겹치는 사진과 그라데이션은 그대로 옮기지 못합니다. 한 색의 선·면·점으로 단순화해 다시 그린 도안으로 진행합니다."}},{"@type":"Question","name":"로고를 봉투 어디에 넣어야 하나요?","acceptedAnswer":{"@type":"Answer","text":"가운데에 로고, 아래쪽에 사이트 주소나 인스타그램 계정, QR, 세탁 안내를 넣는 구성이 가장 많습니다. 지퍼 위 날개와 지퍼 선 아래 이음부, 상단 우측 타공 자리, 좌우·하단 가장자리 접합부는 비워 둡니다."}},{"@type":"Question","name":"동판비는 언제 다시 나오나요?","acceptedAnswer":{"@type":"Answer","text":"동판은 인쇄 색상 하나에 한 장입니다. 같은 규격과 같은 디자인으로 재주문하면 기존 동판을 써서 추가 동판비가 없습니다. 규격이 바뀌거나 글자·그림이 바뀌면 새로 만들어야 하고, 사이즈를 1cm 줄인 것도 새로 파는 쪽입니다."}},{"@type":"Question","name":"도안을 보내면 바로 인쇄되나요?","acceptedAnswer":{"@type":"Answer","text":"첫 제작은 동판 제작 기간을 포함해 10~15일 걸립니다. 그 사이 규격이나 문구를 바꾸면 동판을 다시 새겨야 해서 일정이 그대로 밀립니다. 인쇄 뒤에는 건조와 검수를 거쳐 잉크가 떨어지지 않는 상태로 마무리합니다."}}]}</script>
+<style>
+:root{--ink:#171917;--muted:#666b66;--paper:#f5f4ef;--line:#dedfd8;--lime:#d7f36a;--blue:#123f78;--cyan:#168cc8;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.75;overflow-wrap:break-word}
+a{color:inherit;text-underline-offset:3px}
+.wrap{width:min(940px,calc(100% - 40px));margin:auto}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:900;font-size:19px;letter-spacing:-.7px;text-decoration:none;white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:18px;font-size:13px;font-weight:750}
+.nav-links a{text-decoration:none;border-bottom:1px solid transparent;white-space:nowrap}
+.nav-links a:hover{border-color:var(--ink)}
+.nav-cta{background:var(--ink);color:#fff;border-bottom:0!important;padding:10px 14px;min-height:40px;display:inline-flex;align-items:center}
+.hero{padding:54px 0 30px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:1.4px;color:var(--muted);margin:0}
+h1{font-size:clamp(28px,5.2vw,46px);letter-spacing:-1.6px;line-height:1.24;margin:12px 0 18px;word-break:keep-all}
+.lead{font-size:17px;color:var(--muted);max-width:760px;margin:0 0 20px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;padding:0;list-style:none}
+.facts li{background:#fff;border:1px solid var(--line);padding:8px 12px;font-size:12.5px;font-weight:750;letter-spacing:-.2px}
+.section{padding:30px 0;border-top:1px solid var(--line)}
+h2{font-size:25px;letter-spacing:-.8px;line-height:1.3;margin:6px 0 14px}
+h3{font-size:17px;letter-spacing:-.4px;margin:22px 0 8px}
+p{margin:0 0 14px}
+ul,ol{margin:8px 0 14px;padding-left:22px}
+li{margin-bottom:7px}
+.table-scroll{overflow-x:auto;border:1px solid var(--line);background:#fff;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}
+th,td{padding:11px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#ecede6;font-size:12px;letter-spacing:-.2px;white-space:nowrap;font-weight:800}
+tr:last-child td{border-bottom:0}
+.diagram-wrap{background:#fff;border:1px solid var(--line);padding:18px}
+.diagram{display:block;width:100%;height:auto}
+.diagram-cap{font-size:12px;color:var(--muted);margin:12px 0 0}
+.two-up{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two-up figure{margin:0;background:#fff;border:1px solid var(--line);padding:14px}
+.two-up figcaption{font-size:12px;color:var(--muted);margin-top:8px}
+.two-up svg{display:block;width:100%;height:auto}
+.checklist{list-style:none;padding:0;margin:12px 0 0;counter-reset:ck}
+.checklist li{background:#fff;border:1px solid var(--line);padding:15px 16px 15px 48px;position:relative;margin-bottom:9px;font-size:13.5px;line-height:1.7}
+.checklist li::before{counter-increment:ck;content:counter(ck,decimal-leading-zero);position:absolute;left:16px;top:15px;font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.5px}
+.checklist b{display:block;font-size:14.5px;letter-spacing:-.3px;margin-bottom:2px}
+.checklist span{color:var(--muted)}
+.cta{background:var(--lime);padding:32px 28px;margin:26px 0 60px}
+.cta h2{margin:0 0 10px}
+.cta p{font-size:14px;margin:0 0 14px;max-width:560px}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 18px;border:1px solid var(--ink);font:inherit;font-size:13px;font-weight:800;text-decoration:none;cursor:pointer;background:#fff;color:var(--ink)}
+.btn.dark{background:var(--ink);color:#fff}
+.btn:hover{opacity:.86}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:800;font-size:15px;letter-spacing:-.3px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:800;color:var(--muted)}
+.faq details[open] summary::after{content:"–"}
+.faq p{font-size:13px;color:var(--muted);margin:10px 0 0}
+.notice{font-size:12px;color:var(--muted)}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:8px}
+.links a{background:#fff;border:1px solid var(--line);padding:16px;text-decoration:none;display:block}
+.links b{display:block;font-size:14px;letter-spacing:-.3px;margin-bottom:4px}
+.links span{font-size:12px;color:var(--muted)}
+.links a:hover{border-color:var(--ink)}
+.footer{background:var(--ink);color:#fff;padding:24px 0;font-size:12px}
+.footer a{color:#fff}
+.biz-info{margin-top:6px;font-size:11px;line-height:1.7;display:flex;flex-wrap:wrap;gap:2px 12px}
+@media(max-width:820px){.two-up,.links{grid-template-columns:1fr}}
+@media(max-width:700px){.nav-links a:not(.nav-cta){display:none}}
+@media(max-width:600px){
+  .wrap{width:calc(100% - 28px)}
+  .nav{padding:16px 0}
+  .brand{font-size:17px}
+  .hero{padding:38px 0 24px}
+  .lead{font-size:15px}
+  h2{font-size:21px}
+  .section{padding:24px 0}
+  .diagram-wrap{padding:12px}
+  .cta{padding:24px 18px;margin-bottom:44px}
+  .checklist li{padding:14px 14px 14px 42px}
+}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="./">청년지퍼백공장</a>
+  <nav class="nav-links" aria-label="주요 메뉴">
+    <a href="./size-calculator.html">사이즈 계산기</a>
+    <a href="./artwork-guide.html" aria-current="page">도안 가이드</a>
+    <a href="./journal.html">제작저널</a>
+    <a class="nav-cta" href="http://pf.kakao.com/_mCxjJT/chat" target="_blank" rel="noopener noreferrer">견적 문의</a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">ARTWORK GUIDE · 1색 동판</p>
+    <h1>지퍼백 로고 AI 도안,<br>보내기 전 체크 가이드</h1>
+    <p class="lead">지퍼백 인쇄는 1도 동판으로 찍습니다. 도안을 어떤 형식으로 만들고, 어디까지 글자를 넣고, 어디를 비워야 하는지 순서대로 정리했습니다. 이 순서만 지키면 다시 그리는 일 없이 첫 제작까지 갑니다.</p>
+    <ul class="facts">
+      <li>AI · PDF · SVG</li>
+      <li>글자 아웃라인</li>
+      <li>1도 블랙 · 화이트</li>
+      <li>지퍼선·타공 비우기</li>
+      <li>첫 제작 10~15일</li>
+    </ul>
+  </section>
+
+  <section class="section" id="files" aria-labelledby="files-title">
+    <h2 id="files-title">1. 전달 파일 형식</h2>
+    <p>인쇄는 도안을 판에 새겨서 찍습니다. 그래서 받는 파일이 벡터여야 선과 글자가 뭉개지지 않습니다. 아래 여섯 가지만 확인하고 보내 주세요.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th scope="col">항목</th><th scope="col">이렇게 보내주세요</th><th scope="col">이유</th></tr></thead>
+        <tbody>
+          <tr><td><b>파일 형식</b></td><td>AI 우선, PDF · SVG 가능</td><td>벡터 파일이라 확대해도 선이 살아 있습니다. 실제 인쇄 크기에서 선이 무너지지 않습니다.</td></tr>
+          <tr><td><b>벡터가 없을 때</b></td><td>해상도 높은 PNG · JPG로 상담</td><td>그대로 쓰지 않고, 실제 인쇄 크기에서 선이 살아나는지 확인한 뒤 진행합니다.</td></tr>
+          <tr><td><b>글자</b></td><td>전체 텍스트 아웃라인(윤곽선)</td><td>서체가 설치되지 않은 환경에서도 글자 모양이 그대로 유지됩니다. 글자를 그림으로 바꿔 두는 작업입니다.</td></tr>
+          <tr><td><b>이미지</b></td><td>링크가 아니라 파일에 포함</td><td>이미지를 링크로 걸어 두면 받는 쪽에서 이미지가 빠진 채로 열립니다.</td></tr>
+          <tr><td><b>배경</b></td><td>흰 배경·배경색 없이</td><td>투명 원단에는 종이 같은 흰 바탕이 인쇄되지 않습니다. 봉투에 옷을 담는 순간 옷 색이 그대로 로고의 배경이 됩니다.</td></tr>
+          <tr><td><b>크기 확인</b></td><td>실제 인쇄 크기로 출력해 확인</td><td>화면에서 크게 보이던 글씨가 봉투에서는 안 읽히는 경우가 많습니다. 글자가 많을수록 실제 크기로 먼저 봐야 합니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="notice">파일 이름은 브랜드명_규격_인쇄색으로 맞춰 주시면 상담이 빨라집니다. 예: BRAND_35x45_black.ai</p>
+  </section>
+
+  <section class="section" id="one-color" aria-labelledby="one-color-title">
+    <h2 id="one-color-title">2. 1도 동판인쇄 기준</h2>
+    <p>도수를 정하는 건 색이 아니라 판입니다. <b>인쇄 색상 하나에 동판 한 장</b>이 들어갑니다. 검정 한 색이면 한 장, 검정과 흰색 두 색이면 두 장입니다.</p>
+    <h3>한 색으로만 찍습니다</h3>
+    <p>1도 동판은 잉크 한 색을 판에 새겨 원단에 옮기는 방식입니다. 면이 고르게 찍히는 대신, 색이 여러 단계로 겹치는 이미지는 이 방식으로 옮길 수 없습니다. <b>사진과 그라데이션은 그대로 인쇄되지 않습니다.</b> 명암이 있는 로고는 한 색의 선·면·점으로 단순화해 다시 그린 도안으로 진행합니다.</p>
+    <p>투명 원단 위에서는 블랙과 화이트가 가장 또렷하게 읽힙니다. 어두운 옷을 주로 담는 브랜드는 화이트, 로고 선이 가늘거나 글자가 많으면 블랙이 유리합니다. 2도 이상도 가능하지만 색이 늘면 동판과 인쇄 준비가 함께 늘어나서 제작 수량과 같이 상담합니다.</p>
+    <h3>동판비는 색과 규격에 붙습니다</h3>
+    <ul>
+      <li>첫 주문에는 동판을 새로 파는 비용이 견적에 붙습니다.</li>
+      <li>같은 규격, 같은 디자인으로 재주문하면 기존 동판을 그대로 써서 <b>추가 동판비가 없습니다.</b></li>
+      <li>규격이 바뀌거나 글자·그림이 바뀌면 동판을 새로 만들어야 합니다. <b>사이즈를 1cm 줄인 것도 새로 파는 쪽</b>입니다.</li>
+      <li>동판은 지퍼백 사이즈에 맞춰 나오므로, 첫 발주에서 규격을 확정해 두는 것이 다음 주문의 견적을 바꿉니다.</li>
+    </ul>
+  </section>
+
+  <section class="section" id="safe-area" aria-labelledby="safe-title">
+    <h2 id="safe-title">3. 인쇄 안전 여백</h2>
+    <p>봉투에는 인쇄가 닿으면 안 되는 자리가 네 군데 있습니다. 지퍼가 잠기는 날개, 지퍼 선 아래 이음부, 상단 우측 타공, 그리고 좌우·하단 가장자리 접합부입니다. 이 네 곳을 비우고 가운데에 로고를 두면 접힌 옷에 가리지 않고 인쇄도 잘린 데 없이 나옵니다.</p>
+
+    <div class="diagram-wrap">
+      <svg class="diagram" viewBox="0 0 560 580" role="img" aria-labelledby="bagTitle bagDesc">
+        <title id="bagTitle">지퍼백 인쇄 안전 영역 도해</title>
+        <desc id="bagDesc">지퍼백 위쪽의 지퍼 위 날개, 지퍼 선, 지퍼 선 아래 이음부, 상단 우측 타공, 좌우와 하단 가장자리 접합부를 표시하고, 가운데에 로고와 아래 한 줄을 넣는 인쇄 안전 영역을 점선으로 보여 주는 도해.</desc>
+        <defs>
+          <pattern id="hatch" width="9" height="9" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="0" x2="0" y2="9" stroke="#c3c5bc" stroke-width="2.2"/>
+          </pattern>
+          <marker id="arw" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 5 H10" stroke="#123f78" stroke-width="1.4" fill="none"/>
+          </marker>
+        </defs>
+
+        <!-- 봉투 본체 -->
+        <path d="M60 60 H340 V488 a12 12 0 0 1 -12 12 H72 a12 12 0 0 1 -12 -12 Z" fill="#fcfcf8" stroke="#171917" stroke-width="1.6"/>
+
+        <!-- 지퍼 위 날개 -->
+        <rect x="60" y="60" width="280" height="58" fill="url(#hatch)" opacity=".6"/>
+        <!-- 지퍼 -->
+        <line x1="60" y1="118" x2="340" y2="118" stroke="#171917" stroke-width="2.2"/>
+        <line x1="60" y1="126" x2="340" y2="126" stroke="#171917" stroke-width="1.1"/>
+        <g stroke="#171917" stroke-width="1">
+          <line x1="76" y1="118" x2="76" y2="126"/><line x1="96" y1="118" x2="96" y2="126"/>
+          <line x1="116" y1="118" x2="116" y2="126"/><line x1="136" y1="118" x2="136" y2="126"/>
+          <line x1="156" y1="118" x2="156" y2="126"/><line x1="176" y1="118" x2="176" y2="126"/>
+          <line x1="196" y1="118" x2="196" y2="126"/><line x1="216" y1="118" x2="216" y2="126"/>
+          <line x1="236" y1="118" x2="236" y2="126"/><line x1="256" y1="118" x2="256" y2="126"/>
+          <line x1="276" y1="118" x2="276" y2="126"/><line x1="296" y1="118" x2="296" y2="126"/>
+          <line x1="316" y1="118" x2="316" y2="126"/>
+        </g>
+        <!-- 지퍼 선 아래 이음부 -->
+        <rect x="60" y="126" width="280" height="16" fill="url(#hatch)"/>
+        <!-- 좌우 가장자리 접합부 -->
+        <rect x="60" y="142" width="18" height="358" fill="url(#hatch)"/>
+        <rect x="322" y="142" width="18" height="358" fill="url(#hatch)"/>
+        <!-- 하단 가장자리 접합부 -->
+        <rect x="78" y="486" width="244" height="14" fill="url(#hatch)"/>
+
+        <!-- 인쇄 안전 영역 -->
+        <rect x="96" y="190" width="208" height="278" fill="none" stroke="#123f78" stroke-width="1.7" stroke-dasharray="6 5"/>
+        <text x="200" y="216" font-family="Pretendard, sans-serif" font-size="11" fill="#123f78" text-anchor="middle">인쇄 영역</text>
+        <text x="200" y="296" font-family="Pretendard, sans-serif" font-size="28" font-weight="700" letter-spacing="5" fill="#171917" text-anchor="middle">LOGO</text>
+        <text x="200" y="327" font-family="Pretendard, sans-serif" font-size="12" letter-spacing=".8" fill="#171917" text-anchor="middle">zipperbag.net</text>
+
+        <!-- 타공 -->
+        <circle cx="300" cy="168" r="10" fill="#ffffff" stroke="#168cc8" stroke-width="2.2"/>
+
+        <!-- 지시선 -->
+        <g stroke="#9aa096" stroke-width="1" stroke-dasharray="2 3">
+          <line x1="340" y1="86" x2="352" y2="86"/>
+          <line x1="340" y1="122" x2="352" y2="122"/>
+          <line x1="340" y1="137" x2="352" y2="148"/>
+          <line x1="310" y1="170" x2="352" y2="192"/>
+          <line x1="304" y1="264" x2="352" y2="246"/>
+          <line x1="340" y1="440" x2="352" y2="440"/>
+        </g>
+        <g font-family="Pretendard, sans-serif">
+          <text x="356" y="82" font-size="12.5" fill="#171917">지퍼 위 날개</text>
+          <text x="356" y="97" font-size="11" fill="#666b66">1.2~2cm · 세로 포함</text>
+          <text x="356" y="126" font-size="12.5" fill="#171917">지퍼 선</text>
+          <text x="356" y="152" font-size="12.5" fill="#171917">이음부</text>
+          <text x="356" y="166" font-size="11" fill="#666b66">인쇄 피하기</text>
+          <text x="356" y="198" font-size="12.5" fill="#171917">타공</text>
+          <text x="356" y="212" font-size="11" fill="#666b66">상단 우측</text>
+          <text x="356" y="250" font-size="12.5" fill="#171917">인쇄 안전 영역</text>
+          <text x="356" y="265" font-size="11" fill="#666b66">가운데 로고 · 아래 한 줄</text>
+          <text x="356" y="436" font-size="12.5" fill="#171917">가장자리</text>
+          <text x="356" y="450" font-size="11" fill="#666b66">접합부</text>
+        </g>
+
+        <!-- 가로 -->
+        <line x1="60" y1="530" x2="340" y2="530" stroke="#123f78" stroke-width="1.2" marker-start="url(#arw)" marker-end="url(#arw)"/>
+        <line x1="60" y1="520" x2="60" y2="540" stroke="#123f78" stroke-width="1"/>
+        <line x1="340" y1="520" x2="340" y2="540" stroke="#123f78" stroke-width="1"/>
+        <text x="200" y="522" font-family="Pretendard, sans-serif" font-size="12" fill="#123f78" text-anchor="middle">가로</text>
+        <!-- 세로 -->
+        <line x1="36" y1="60" x2="36" y2="500" stroke="#123f78" stroke-width="1.2" marker-start="url(#arw)" marker-end="url(#arw)"/>
+        <line x1="28" y1="60" x2="44" y2="60" stroke="#123f78" stroke-width="1"/>
+        <line x1="28" y1="500" x2="44" y2="500" stroke="#123f78" stroke-width="1"/>
+        <text x="20" y="280" font-family="Pretendard, sans-serif" font-size="12" fill="#123f78" text-anchor="middle" transform="rotate(-90 20 280)">세로</text>
+      </svg>
+      <p class="diagram-cap">빗금 친 자리는 인쇄를 두지 않는 곳입니다. 세로는 지퍼 위 날개 끝까지 잰 길이라, 옷이 들어가는 높이는 표기보다 조금 짧습니다.</p>
+    </div>
+
+    <h3>어디를 비우고 어디에 넣을까</h3>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th scope="col">자리</th><th scope="col">왜 피해야 하나</th><th scope="col">이렇게</th></tr></thead>
+        <tbody>
+          <tr><td><b>지퍼 위 날개</b><br>약 1.2~2cm</td><td>지퍼가 잠기는 부분이고, 이 길이가 규격 세로에 포함됩니다.</td><td>로고·글자를 넣지 않습니다.</td></tr>
+          <tr><td><b>지퍼 선 아래 이음부</b></td><td>지퍼가 붙는 자리라 인쇄가 걸리면 주름에 실금이 갑니다.</td><td>띠를 그대로 비웁니다.</td></tr>
+          <tr><td><b>상단 우측 타공</b></td><td>지퍼 선 아래 상단 우측 원단에 구멍이 뚫립니다.</td><td>구멍 지름만큼 비워 둡니다(권장).</td></tr>
+          <tr><td><b>좌우·하단 가장자리</b></td><td>접합부라 인쇄가 잘리거나 들뜹니다.</td><td>가장자리에서 1cm 이상 띄웁니다(권장).</td></tr>
+          <tr><td><b>가운데</b></td><td>옷을 담아도 가려지지 않는 자리입니다.</td><td>로고를 넣습니다.</td></tr>
+          <tr><td><b>아래 한 줄</b></td><td>사이트 주소·인스타그램 계정·QR·세탁 안내를 넣는 자리입니다.</td><td>작은 글씨는 실제 크기로 읽히는지 확인합니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="notice">날개 1.2~2cm와 타공 위치는 사이트에 적힌 제작 기준입니다. 가장자리 1cm와 타공 여유는 이 가이드의 권장값이고, 실제 인쇄 가능 영역은 규격과 동판을 확인한 뒤 상담에서 확정합니다.</p>
+
+    <h3>한 색으로 옮길 수 있는 도안, 없는 도안</h3>
+    <div class="two-up">
+      <figure>
+        <svg viewBox="0 0 300 230" role="img" aria-labelledby="okTitle okDesc">
+          <title id="okTitle">1도 인쇄에 맞는 도안 예</title>
+          <desc id="okDesc">한 색의 굵은 선과 면으로 된 로고와 아래 한 줄 문구로 구성된, 1도 동판인쇄에 그대로 쓸 수 있는 도안 예시.</desc>
+          <rect x="14" y="14" width="272" height="170" fill="#fcfcf8" stroke="#dedfd8"/>
+          <circle cx="80" cy="86" r="21" fill="#171917"/>
+          <text x="112" y="96" font-family="Pretendard, sans-serif" font-size="24" font-weight="800" letter-spacing="2" fill="#171917">MONO</text>
+          <line x1="46" y1="124" x2="254" y2="124" stroke="#171917" stroke-width="2"/>
+          <text x="46" y="146" font-family="Pretendard, sans-serif" font-size="10" letter-spacing="1" fill="#171917">@brand_official</text>
+          <text x="150" y="210" font-family="Pretendard, sans-serif" font-size="11.5" font-weight="700" fill="#171917" text-anchor="middle">한 색 선·면 — 그대로 인쇄</text>
+        </svg>
+        <figcaption>로고를 한 색으로 정리하고, 글자는 굵기를 살려 크게. 아래 한 줄은 실제 크기에서 읽히는지 확인합니다.</figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="0 0 300 230" role="img" aria-labelledby="noTitle noDesc">
+          <title id="noTitle">1도 인쇄에 맞지 않는 도안 예</title>
+          <desc id="noDesc">여러 색이 번지는 그라데이션과 사진이 들어간 도안에 사선을 그어 1도 동판인쇄로는 그대로 옮길 수 없음을 표시한 예시.</desc>
+          <defs>
+            <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#cfe3f2"/><stop offset=".45" stop-color="#7fa6c2"/><stop offset=".7" stop-color="#b8a2c8"/><stop offset="1" stop-color="#38403c"/>
+            </linearGradient>
+          </defs>
+          <rect x="14" y="14" width="272" height="170" fill="#fcfcf8" stroke="#dedfd8"/>
+          <ellipse cx="105" cy="86" rx="52" ry="42" fill="url(#grad)"/>
+          <text x="176" y="96" font-family="Pretendard, sans-serif" font-size="22" font-weight="800" fill="url(#grad)">BRAND</text>
+          <text x="46" y="146" font-family="Pretendard, sans-serif" font-size="10" fill="#8b8f88">사진 · 농담 · 여러 색</text>
+          <line x1="26" y1="176" x2="274" y2="26" stroke="#b33a3a" stroke-width="2.6"/>
+          <text x="150" y="210" font-family="Pretendard, sans-serif" font-size="11.5" font-weight="700" fill="#171917" text-anchor="middle">사진·그라데이션 — 다시 그려야 합니다</text>
+        </svg>
+        <figcaption>한 색의 판으로는 색이 여러 단계로 겹치는 면을 찍을 수 없습니다. 로고를 선과 면으로 단순화해 다시 그린 도안으로 진행합니다.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="mistakes" aria-labelledby="mistakes-title">
+    <h2 id="mistakes-title">4. 반려되거나 묻어나는 실수</h2>
+    <p>상담에서 도안을 다시 받는 이유는 대부분 아래 아홉 가지입니다. 보내기 전에 한 번만 훑어보세요.</p>
+    <ol class="checklist">
+      <li><b>글자가 너무 작습니다</b><span>화면에서 크게 보이던 글씨가 봉투에서는 안 읽힙니다. 실제 인쇄 크기로 출력해 확인합니다.</span></li>
+      <li><b>글자를 아웃라인하지 않았습니다</b><span>서체가 없는 환경에서 다른 글꼴로 바뀌거나 글자가 빠집니다. 보내기 전에 전체 텍스트를 윤곽선으로 바꿉니다.</span></li>
+      <li><b>이미지를 링크로 걸었습니다</b><span>받는 쪽에서 이미지가 빠진 채 열립니다. 포함(embed) 상태로 저장합니다.</span></li>
+      <li><b>사진·그라데이션을 그대로 넣었습니다</b><span>1도 동판은 잉크 한 색으로 찍습니다. 한 색의 선·면·점으로 단순화해 다시 그려야 합니다.</span></li>
+      <li><b>유채색을 그대로 썼습니다</b><span>모니터나 흰 종이에서 본 색과 투명 원단 위의 색은 다릅니다. 뒤에 담긴 옷 색이 배경이 되기 때문입니다. 그래서 리오더 때 무채색으로 바꾸는 경우가 대부분입니다.</span></li>
+      <li><b>로고가 접힌 옷에 가립니다</b><span>봉투를 펼쳐 놓았을 때 예쁜 것과, 옷을 담고 지퍼를 닫았을 때 보이는 것은 다릅니다. 담은 상태로 사진을 찍어 확인합니다.</span></li>
+      <li><b>지퍼선이나 타공 자리에 인쇄가 걸렸습니다</b><span>지퍼가 잠기는 날개와 구멍 자리에 인쇄가 들어가면 봉투를 다시 만들어야 합니다. 안전 영역 안으로 옮깁니다.</span></li>
+      <li><b>규격을 나중에 바꿨습니다</b><span>규격이 바뀌면 동판을 새로 새겨야 하고, 첫 제작(10~15일, 시즌에 따라 변동 가능) 일정이 그대로 밀립니다. 규격은 발주 전에 확정합니다.</span></li>
+      <li><b>받은 봉투의 잉크 묻어남을 확인하지 않았습니다</b><span>겉으로는 깔끔해 보여도 사용하면서 묻을 수 있습니다. 손으로 문질러 보고, 이전에 쓴 봉투가 있으면 한 장 보내 확인하는 편이 정확합니다. 묻으면 고객 변상과 상품 오염까지 이어집니다.</span></li>
+    </ol>
+    <p class="notice">본 가이드는 도안 준비를 돕기 위한 참고 안내입니다. 실제 인쇄 가능 여부와 세부 작업 조건, 납기(첫 제작 10~15일 / 리오더 7~10일, 시즌에 따라 변동 가능)는 제출하신 도안과 규격 확인 후 상담에서 최종 확정합니다.</p>
+  </section>
+
+  <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">자주 묻는 것</h2>
+    <details>
+      <summary>로고 파일은 어떤 형식이 가장 좋나요?</summary>
+      <p>AI·PDF·SVG 벡터가 가장 좋습니다. 없으면 해상도 높은 PNG·JPG로 상담하고, 실제 인쇄 크기에서 선이 살아나는지 확인합니다. 글자는 아웃라인, 이미지는 파일에 포함해 주세요.</p>
+    </details>
+    <details>
+      <summary>사진이 들어간 로고도 인쇄되나요?</summary>
+      <p>사진을 그대로 옮기는 건 어렵습니다. 1도 동판은 잉크 한 색을 판에 새겨 찍는 방식이라 색이 여러 단계로 겹치는 면을 표현하지 못합니다. 사진을 한 색의 선과 면으로 단순화한 도안이면 진행할 수 있습니다.</p>
+    </details>
+    <details>
+      <summary>로고를 봉투 어디에 넣어야 하나요?</summary>
+      <p>가운데에 로고, 아래쪽에 사이트 주소나 인스타그램 계정, QR, 세탁 안내를 넣는 구성이 가장 많습니다. 지퍼 위 날개와 지퍼 선 아래 이음부, 상단 우측 타공 자리, 좌우·하단 가장자리는 비워 둡니다.</p>
+    </details>
+    <details>
+      <summary>규격을 조금 바꾸면 동판비가 다시 나오나요?</summary>
+      <p>네. 동판은 지퍼백 사이즈에 맞춰 나오기 때문에 사이즈를 1cm 줄여도 새로 만들어야 합니다. 같은 규격·같은 디자인 재주문이면 기존 동판을 써서 추가 동판비가 없습니다.</p>
+    </details>
+    <details>
+      <summary>도안만 먼저 보내고 규격은 나중에 정해도 되나요?</summary>
+      <p>도안을 먼저 봐 두는 건 괜찮습니다. 다만 동판은 규격에 맞춰 나오므로, 발주 전에 규격을 확정해야 첫 제작(10~15일, 시즌에 따라 변동 가능) 일정이 밀리지 않습니다. 규격이 아직 없다면 <a href="./size-calculator.html">사이즈 계산기</a>로 접은 옷의 치수부터 잡아 보세요.</p>
+    </details>
+  </section>
+
+  <section class="section" id="next" aria-labelledby="next-title">
+    <h2 id="next-title">같이 보면 좋은 페이지</h2>
+    <div class="links">
+      <a href="./size-calculator.html"><b>사이즈 계산기</b><span>접은 옷의 가로·세로·두께로 규격과 두께, 타공, 최소 수량 계산</span></a>
+      <a href="./apparel-zipperbag.html"><b>의류 지퍼백 기준</b><span>0.1t 투명 LDPE, 1도 블랙·화이트, 3,000장부터</span></a>
+      <a href="./journal-zipperbag-printing.html"><b>동판비와 소량제작</b><span>동판이 다시 붙는 조건과 3,000·5,000장 수량 기준</span></a>
+    </div>
+  </section>
+
+  <div class="cta">
+    <h2>도안, 보내기 전에 한 번 봐 드립니다</h2>
+    <p>로고 파일과 담는 옷 사진, 규격·수량·인쇄 색을 카카오톡 채널로 보내 주세요. 1도로 옮길 수 있는지, 안전 영역 안에 들어오는지 확인해 함께 정리합니다.</p>
+    <div class="actions">
+      <a class="btn dark" href="http://pf.kakao.com/_mCxjJT/chat" target="_blank" rel="noopener noreferrer">카카오톡으로 상담하기 ↗</a>
+      <a class="btn" href="./size-calculator.html">사이즈 계산기 열기 →</a>
+    </div>
+  </div>
+</main>
+<footer class="footer"><div class="wrap">© 청년지퍼백공장 · <a href="./">홈페이지로 돌아가기</a>
+<div class="biz-info"><span>상호 청년지퍼백공장</span><span>대표 김진우</span><span>사업자등록번호 774-02-01517</span><span>경기도 부천시 소사로177번길</span><span>전화 <a href="tel:01030577644">010-3057-7644</a></span><span>이메일 <a href="mailto:ceo@zipperbag.net">ceo@zipperbag.net</a></span></div>
+</div></footer>
+</body>
+</html>

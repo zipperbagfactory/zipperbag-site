@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TXR2C9EYRY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TXR2C9EYRY');
+
+  // 견적 문의 진입과 카카오톡 채널 이동을 각각 별도 이벤트로 측정합니다.
+  document.addEventListener('click', function(event) {
+    var target = event.target;
+    var link = target && target.closest ? target.closest('a[href]') : null;
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    var isContactSection = href === '#contact' || href === './#contact' || href === '/#contact';
+    var isKakaoQuote = href.indexOf('pf.kakao.com/_mCxjJT') !== -1;
+    if (!isContactSection && !isKakaoQuote) return;
+    gtag('event', isKakaoQuote ? 'kakao_quote_click' : 'quote_click', {
+      link_text: (link.textContent || '').trim().slice(0, 80),
+      page_path: window.location.pathname,
+      link_url: href
+    });
+  });
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지퍼백 사이즈 계산기 — 접은 옷으로 규격·두께 계산 | 청년지퍼백공장</title>
+<meta name="description" content="접은 상품의 가로·세로·두께를 넣으면 지퍼 위 날개와 앞뒤 여유분을 반영해 추천 지퍼백 규격(가로×세로), 두께, 상단 타공, 최소 수량까지 바로 계산합니다. 28×38·35×45·36×50cm 등 실제 제작 규격 기준.">
+<link rel="canonical" href="https://www.zipperbag.net/size-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="지퍼백 사이즈 계산기 | 접은 옷으로 규격 계산 - 청년지퍼백공장">
+<meta property="og:description" content="접은 가로·세로·두께를 넣으면 추천 규격과 두께, 타공, 최소 수량이 한 번에 나옵니다. 계산값을 복사해 카카오톡 상담에 그대로 붙여 넣으세요.">
+<meta property="og:url" content="https://www.zipperbag.net/size-calculator.html">
+<meta property="og:site_name" content="청년지퍼백공장">
+<meta property="og:image" content="https://www.zipperbag.net/hero_rolls_final.jpg">
+<meta property="og:image:alt" content="지퍼백 원단 롤이 쌓인 청년지퍼백공장 작업 현장">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="지퍼백 사이즈 계산기 | 청년지퍼백공장">
+<meta name="twitter:description" content="접은 옷의 가로·세로·두께로 지퍼백 규격과 두께, 타공, 최소 수량을 바로 계산합니다.">
+<meta name="twitter:image" content="https://www.zipperbag.net/hero_rolls_final.jpg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"청년지퍼백공장","url":"https://www.zipperbag.net/","description":"브랜드와 쇼핑몰을 위한 PE 지퍼백 제작·인쇄 및 맞춤형 지퍼폴리백 제작 상담","sameAs":["https://blog.naver.com/zipperbagnet","https://blog.naver.com/gugirl77","https://blog.naver.com/zipperbag_net","https://zipperbag.tistory.com/","https://www.instagram.com/zipperbag.official/","http://pf.kakao.com/_mCxjJT"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"지퍼백 사이즈 계산기","url":"https://www.zipperbag.net/size-calculator.html","description":"접은 상품의 가로·세로·두께와 용도를 넣으면 지퍼 위 날개와 앞뒤 여유분을 반영해 추천 지퍼백 규격, 두께, 타공, 최소 수량을 계산합니다.","applicationCategory":"BusinessApplication","operatingSystem":"웹 브라우저","browserRequirements":"JavaScript 필요","inLanguage":"ko","isAccessibleForFree":true,"datePublished":"2026-12-14","dateModified":"2026-12-14","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"publisher":{"@type":"Organization","name":"청년지퍼백공장","url":"https://www.zipperbag.net/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.zipperbag.net/"},{"@type":"ListItem","position":2,"name":"지퍼백 사이즈 계산기","item":"https://www.zipperbag.net/size-calculator.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"지퍼백 규격은 접은 옷에서 몇 cm를 더해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"접은 옷이 규격 안에 2~3cm 여유를 두고 들어가야 지퍼가 끝까지 잠깁니다. 세로는 지퍼 위 날개 끝까지 잰 길이라 실제로 옷이 들어가는 높이는 그보다 짧습니다. 이 계산기는 여유 2cm에 접었을 때 두께와 날개 1.5cm를 더해 규격을 잡습니다."}},{"@type":"Question","name":"두께는 어떤 기준으로 고르나요?","acceptedAnswer":{"@type":"Answer","text":"의류 제작 물량의 약 80%가 0.1t입니다. 티셔츠·셔츠 1~2장처럼 가벼운 단품은 0.05t, 니트·맨투맨 1~2장을 두 규격에 나눠 담는 브랜드는 0.08t 사례가 있습니다. 계산 결과에는 0.1t를 기본으로 표시하고 입력한 두께에 따라 대안 두께를 함께 안내합니다."}},{"@type":"Question","name":"계산된 규격이 기존에 만든 규격과 다르면 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"규격이 바뀌면 동판을 새로 만들어야 해서 첫 제작에 동판비가 붙습니다. 계산 결과는 홈페이지에 적힌 실제 제작 규격 중 가장 가까운 것을 먼저 보여 주고, 해당 규격이 없으면 1cm 단위로 올린 값을 안내합니다. 규격과 동판 조건은 상담에서 확정합니다."}},{"@type":"Question","name":"최소 수량과 타공 비용은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"의류·일반 작업은 3,000장부터, 병원·한의원은 5,000장 기준으로 안내합니다. 공공의료기관은 10,000장으로 진행한 사례가 있습니다. 상단 우측 타공(공기구멍)은 추가 비용 없이 넣고, 견적에 적힌 조건 안에서 추가 요금은 없습니다."}},{"@type":"Question","name":"계산값을 그대로 주문하면 되나요?","acceptedAnswer":{"@type":"Answer","text":"계산값은 상담 전에 조건을 정리하기 위한 추정값입니다. 실제 규격·두께·수량·납기는 접은 옷 사진과 함께 상담에서 다시 확인합니다. 첫 제작은 동판 제작을 포함해 10~15일 걸립니다."}}]}</script>
+<style>
+:root{--ink:#171917;--muted:#666b66;--paper:#f5f4ef;--line:#dedfd8;--lime:#d7f36a;--blue:#123f78;--cyan:#168cc8;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.75;overflow-wrap:break-word}
+a{color:inherit;text-underline-offset:3px}
+.wrap{width:min(980px,calc(100% - 40px));margin:auto}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:900;font-size:19px;letter-spacing:-.7px;text-decoration:none;white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:18px;font-size:13px;font-weight:750}
+.nav-links a{text-decoration:none;border-bottom:1px solid transparent;white-space:nowrap}
+.nav-links a:hover{border-color:var(--ink)}
+.nav-cta{background:var(--ink);color:#fff;border-bottom:0!important;padding:10px 14px;min-height:40px;display:inline-flex;align-items:center}
+.hero{padding:54px 0 30px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:1.4px;color:var(--muted);margin:0}
+h1{font-size:clamp(28px,5.2vw,46px);letter-spacing:-1.6px;line-height:1.24;margin:12px 0 18px;word-break:keep-all}
+.lead{font-size:17px;color:var(--muted);max-width:760px;margin:0 0 22px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:0}
+.stat{background:#fff;padding:14px 16px}
+.stat b{display:block;font-size:11px;letter-spacing:.6px;color:var(--muted);font-weight:800}
+.stat span{font-size:14px;font-weight:750;letter-spacing:-.3px}
+.section{padding:30px 0;border-top:1px solid var(--line)}
+h2{font-size:25px;letter-spacing:-.8px;line-height:1.3;margin:6px 0 14px}
+h3{font-size:17px;letter-spacing:-.4px;margin:22px 0 8px}
+p{margin:0 0 14px}
+ul,ol{margin:8px 0 14px;padding-left:22px}
+li{margin-bottom:7px}
+.mini{font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:750}
+/* calculator */
+.calc{background:#fff;border:1px solid var(--line);padding:24px}
+.calc-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:26px;align-items:start}
+.calc-grid>*{min-width:0}
+.unit-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.unit-row.two{grid-template-columns:1fr 1fr;margin-top:14px}
+.field label{display:block;font-size:12px;font-weight:800;margin-bottom:6px;letter-spacing:-.2px}
+.field input,.field select{width:100%;padding:12px;border:1px solid var(--line);font:inherit;font-size:16px;font-weight:700;background:var(--paper);border-radius:0;color:var(--ink)}
+.field select{font-size:14px;font-weight:700}
+.field input:focus,.field select:focus{outline:2px solid var(--ink);outline-offset:1px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:13px;font-weight:700;margin:16px 0 4px;cursor:pointer}
+.check input{width:20px;height:20px;margin:2px 0 0;accent-color:#171917;flex:0 0 auto}
+.check small{display:block;font-size:11.5px;font-weight:600;color:var(--muted);line-height:1.6}
+.presets{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1px solid var(--line);background:#fff;padding:9px 11px;font:inherit;font-size:12.5px;font-weight:750;letter-spacing:-.2px;cursor:pointer;min-height:40px;color:var(--ink)}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* result */
+.result{border:1px solid var(--ink);background:var(--paper);padding:22px}
+.result-kicker{font-size:11px;font-weight:800;letter-spacing:1px;color:var(--muted);margin:0 0 4px}
+.result-size{font-size:clamp(30px,6.4vw,40px);font-weight:900;letter-spacing:-1.6px;line-height:1.1;margin:0}
+.result-sub{font-size:11.5px;color:var(--muted);margin:6px 0 14px}
+.rows{margin:0 0 12px}
+.row{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px dashed #cfd0c8;font-size:13px;margin:0}
+.row dt{color:var(--muted);font-weight:700;flex:0 0 auto}
+.row dd{margin:0;font-weight:800;text-align:right}
+.calc-note{font-size:11.5px;color:#4a4f49;background:#ecede6;padding:10px 12px;margin:0 0 8px;line-height:1.65}
+.calc-src{font-size:11.5px;color:var(--muted);margin:0}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:13px 18px;border:1px solid var(--ink);font:inherit;font-size:13px;font-weight:800;text-decoration:none;cursor:pointer;background:#fff;color:var(--ink)}
+.btn.dark{background:var(--ink);color:#fff}
+.btn:hover{opacity:.86}
+/* tables */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);background:#fff;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}
+th,td{padding:11px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#ecede6;font-size:12px;letter-spacing:-.2px;white-space:nowrap;font-weight:800}
+td b{font-weight:800}
+tr:last-child td{border-bottom:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:#fff;border:1px solid var(--line);padding:18px}
+.card h3{margin:0 0 6px;font-size:16px}
+.card p{font-size:12.5px;color:var(--muted);margin:0}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:800;font-size:15px;letter-spacing:-.3px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:800;color:var(--muted)}
+.faq details[open] summary::after{content:"–"}
+.faq p{font-size:13px;color:var(--muted);margin:10px 0 0}
+.cta{background:var(--lime);padding:32px 28px;margin:26px 0 60px}
+.cta h2{margin:0 0 10px}
+.cta p{font-size:14px;margin:0 0 14px;max-width:560px}
+.cta .actions{margin-top:0}
+.notice{font-size:12px;color:var(--muted)}
+.footer{background:var(--ink);color:#fff;padding:24px 0;font-size:12px}
+.footer a{color:#fff}
+.biz-info{margin-top:6px;font-size:11px;line-height:1.7;display:flex;flex-wrap:wrap;gap:2px 12px}
+@media(max-width:820px){.calc-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}}
+@media(max-width:700px){.nav-links a:not(.nav-cta){display:none}}
+@media(max-width:600px){
+  .wrap{width:calc(100% - 28px)}
+  .nav{padding:16px 0}
+  .brand{font-size:17px}
+  .hero{padding:38px 0 24px}
+  .lead{font-size:15px}
+  .calc{padding:18px 16px}
+  .result{padding:18px 16px}
+  h2{font-size:21px}
+  .section{padding:24px 0}
+  .unit-row{gap:8px}
+  .unit-row.two{grid-template-columns:1fr}
+  .field input{padding:11px 8px;font-size:15px}
+  .field label{font-size:11px;letter-spacing:-.4px}
+  .cta{padding:24px 18px;margin-bottom:44px}
+}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="./">청년지퍼백공장</a>
+  <nav class="nav-links" aria-label="주요 메뉴">
+    <a href="./size-calculator.html" aria-current="page">사이즈 계산기</a>
+    <a href="./artwork-guide.html">도안 가이드</a>
+    <a href="./journal.html">제작저널</a>
+    <a class="nav-cta" href="http://pf.kakao.com/_mCxjJT/chat" target="_blank" rel="noopener noreferrer">견적 문의</a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">SIZE CALCULATOR</p>
+    <h1>접은 옷에 맞는<br>지퍼백 규격, 바로 계산합니다</h1>
+    <p class="lead">접었을 때의 가로·세로·두께를 넣으면 지퍼 위 날개와 앞뒤 여유분을 더해 규격을 잡습니다. 두께·인쇄·최소 수량·타공까지 한 번에 정리되고, 계산값은 그대로 복사해 상담에 붙여 넣으면 됩니다.</p>
+    <div class="stats" aria-label="제작 기본 사양">
+      <div class="stat"><b>원단</b><span>맑은 투명 LDPE</span></div>
+      <div class="stat"><b>두께</b><span>0.05 · 0.08 · 0.1t</span></div>
+      <div class="stat"><b>최소 수량</b><span>3,000장부터</span></div>
+      <div class="stat"><b>타공</b><span>상단 우측 무료</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="calculator" aria-labelledby="calc-title">
+    <h2 id="calc-title">사이즈 계산기</h2>
+    <p class="mini">접은 상품의 치수를 넣거나, 아래 프리셋에서 상품을 고르세요.</p>
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <div class="unit-row">
+            <div class="field">
+              <label for="in-w">접은 가로 (cm)</label>
+              <input id="in-w" name="width" type="number" inputmode="decimal" min="1" max="100" step="0.5" value="28" aria-describedby="calc-help">
+            </div>
+            <div class="field">
+              <label for="in-h">접은 세로 (cm)</label>
+              <input id="in-h" name="height" type="number" inputmode="decimal" min="1" max="100" step="0.5" value="33">
+            </div>
+            <div class="field">
+              <label for="in-t">접었을 때 두께 (cm)</label>
+              <input id="in-t" name="thickness" type="number" inputmode="decimal" min="0.2" max="20" step="0.5" value="4">
+            </div>
+          </div>
+          <p class="notice" id="calc-help">옷을 펴서 잰 치수가 아니라, 실제로 접어 놓았을 때의 치수입니다.</p>
+
+          <div class="unit-row two">
+            <div class="field">
+              <label for="in-use">용도 (최소 수량)</label>
+              <select id="in-use" name="use">
+                <option value="apparel">의류·일반 3,000장</option>
+                <option value="medical">병원·한의원 5,000장</option>
+                <option value="public">공공의료 10,000장</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="in-print">인쇄 색</label>
+              <select id="in-print" name="print">
+                <option value="black">1도 블랙</option>
+                <option value="white">1도 화이트</option>
+              </select>
+            </div>
+          </div>
+
+          <label class="check" for="in-hole">
+            <input id="in-hole" name="hole" type="checkbox" checked>
+            <span>상단 우측 타공(공기구멍) 넣기
+              <small>지퍼 선 아래 원단에 뚫습니다. 추가 비용 없이 넣고, 필요 없으면 빼고 제작합니다.</small>
+            </span>
+          </label>
+
+          <div class="presets">
+            <p class="mini">프리셋 — 실제 제작 사례 규격</p>
+            <div class="chips" id="presets" role="group" aria-label="상품 프리셋"></div>
+          </div>
+        </div>
+
+        <div class="result" id="result" aria-live="polite">
+          <p class="result-kicker" id="r-kicker">입력값 기준</p>
+          <p class="result-size" id="r-size">28 × 38 cm</p>
+          <p class="result-sub" id="r-sub">가로 × 세로 · 세로는 지퍼 위 날개 끝까지 잰 길이</p>
+          <dl class="rows">
+            <div class="row"><dt>원단</dt><dd id="r-fabric">맑은 투명 LDPE</dd></div>
+            <div class="row"><dt>두께</dt><dd id="r-thick">0.1t</dd></div>
+            <div class="row"><dt>대안 두께</dt><dd id="r-alt">0.05t · 0.08t</dd></div>
+            <div class="row"><dt>인쇄</dt><dd id="r-print">1도 동판인쇄 · 블랙</dd></div>
+            <div class="row"><dt>최소 수량</dt><dd id="r-moq">3,000장부터</dd></div>
+            <div class="row"><dt>타공</dt><dd id="r-hole">상단 우측 포함</dd></div>
+            <div class="row"><dt>납기</dt><dd id="r-lead">첫 제작 10~15일 · 리오더 7~10일 (시즌 변동)</dd></div>
+          </dl>
+          <p class="calc-note" id="r-calc"></p>
+          <p class="calc-src" id="r-src"></p>
+          <p class="calc-src" style="color:var(--ink);font-weight:500">※ 계산 결과는 참고용 추천 치수입니다. 실제 제작 규격·두께·조건은 제품 부피와 접는 방식에 따라 달라질 수 있으니 상담에서 최종 확정해 주세요.</p>
+          <div class="actions">
+            <button class="btn dark" type="button" id="copy-btn">사양 복사</button>
+            <a class="btn" href="http://pf.kakao.com/_mCxjJT/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담 ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="notice" style="margin-top:12px">두께 0.1t는 의류 제작 물량의 약 80%가 쓰는 값입니다. 본 계산기는 상담 전 참고용이며, 실제 제작 규격·두께·조건은 제품 특성에 따라 달라질 수 있어 상담에서 최종 확정합니다.</p>
+  </section>
+
+  <section class="section" id="formula" aria-labelledby="formula-title">
+    <h2 id="formula-title">계산에 쓰는 여유분</h2>
+    <p>규격은 완성품의 가로×세로입니다. 그런데 봉투에 들어가는 건 펴진 옷이 아니라 접힌 옷이고, 지퍼가 잠기려면 여유가 있어야 합니다. 사이트에 적힌 기준에서 아래 네 가지만 가져와 더했습니다.</p>
+    <div class="table-scroll">
+      <table>
+        <caption class="notice" style="text-align:left;padding:10px 13px">계산식 — 추천 가로 = 접은 가로 + 2cm + 접었을 때 두께 / 추천 세로 = 접은 세로 + 2cm + 접었을 때 두께 + 1.5cm</caption>
+        <thead><tr><th scope="col">항목</th><th scope="col">계산에 넣은 값</th><th scope="col">근거</th></tr></thead>
+        <tbody>
+          <tr><td><b>기본 여유</b></td><td>가로·세로 각 2cm</td><td>접은 옷이 규격 안에 2~3cm 여유를 두고 들어가야 지퍼가 끝까지 잠깁니다. 계산기는 최소값인 2cm를 씁니다.</td></tr>
+          <tr><td><b>앞뒤 두께 여유</b></td><td>접었을 때 두께 × 1</td><td>봉투가 앞면·뒷면으로 두께를 감싸야 합니다. 두꺼운 니트를 얇은 원단에 밀어 넣으면 모서리가 뜨고 지퍼가 잠기지 않습니다.</td></tr>
+          <tr><td><b>지퍼 위 날개</b></td><td>세로에 1.5cm</td><td>세로는 지퍼 위 날개 끝까지 잰 길이입니다. 날개는 약 1.2~2cm이고 이 길이가 규격 세로에 포함됩니다.</td></tr>
+          <tr><td><b>규격 맞추기</b></td><td>0.5cm 올림 후 기존 규격</td><td>계산값에서 1cm 안쪽까지 들어가는 실제 제작 규격을 고릅니다. 없으면 1cm 단위로 올려 별도 규격으로 안내합니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="notice">두께와 날개 여유는 규격을 넉넉하게 잡기 위한 이 페이지의 계산 기준입니다. 같은 규격이라도 접는 방식과 원단 두께에 따라 들어가는 장수가 달라지므로, 주력 상품을 접어 봉투에 넣어 본 사진이 가장 정확합니다.</p>
+  </section>
+
+  <section class="section" id="stock-sizes" aria-labelledby="stock-title">
+    <h2 id="stock-title">실제로 제작한 규격</h2>
+    <p>계산 결과는 아래 규격들과 비교해 가장 가까운 것을 보여 줍니다. 이미 만든 규격을 고르면 동판을 다시 만들지 않아도 됩니다.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th scope="col">규격 (가로×세로)</th><th scope="col">두께</th><th scope="col">주로 담는 것</th><th scope="col">사례</th></tr></thead>
+        <tbody>
+          <tr><td><b>17×23cm</b></td><td>0.05t</td><td>정신건강의학과 약봉투</td><td>복용법 체크란 인쇄</td></tr>
+          <tr><td><b>18×23cm</b></td><td>0.05t</td><td>쭈꾸미 선상낚시</td><td>5,000장 기준</td></tr>
+          <tr><td><b>20×25cm</b></td><td>0.1t</td><td>한의원 약봉투</td><td>1도 인쇄</td></tr>
+          <tr><td><b>25×30cm</b></td><td>0.1t</td><td>유아동복, 수영복</td><td>1도 화이트·타공</td></tr>
+          <tr><td><b>25×32cm</b></td><td>0.07~0.08t</td><td>재활병원 약봉투</td><td>복용 안내 인쇄</td></tr>
+          <tr><td><b>27×35cm</b></td><td>0.1t</td><td>아동복 속봉투</td><td>1도 화이트</td></tr>
+          <tr><td><b>28×38cm</b></td><td>0.08t</td><td>반팔 티셔츠</td><td>XXL도 여유 있게</td></tr>
+          <tr><td><b>30×40cm</b></td><td>0.1t</td><td>여성의류</td><td>맨투맨은 지퍼가 타이트</td></tr>
+          <tr><td><b>32×40cm</b></td><td>0.1t</td><td>니트·가디건</td><td>3,000장</td></tr>
+          <tr><td><b>35×45cm</b></td><td>0.1t</td><td>맨투맨·후드</td><td>가장 많이 쓴 규격</td></tr>
+          <tr><td><b>36×50cm</b></td><td>0.1t</td><td>박시핏 후드·맨투맨</td><td>35×45는 타이트</td></tr>
+          <tr><td><b>40×50cm</b></td><td>0.1t</td><td>아우터·패딩</td><td>3,000장</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="notice">이 밖에 12×24.5 · 14×15 · 14×24.5 · 15×21.5 · 17×27 · 20×30 · 23×30 · 23×32 · 25×35 · 30×35 · 31×44 · 35×43cm 제작 사례가 있습니다. 제작 가능 여부와 수량 조건은 규격마다 달라 상담에서 확인합니다.</p>
+  </section>
+
+  <section class="section" id="conditions" aria-labelledby="cond-title">
+    <h2 id="cond-title">두께·타공·수량은 이렇게 정합니다</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>두께</h3>
+        <p>0.05t는 기본 두께로 가볍고 잘 접힙니다. 0.08t는 중형 의류와 두 규격을 함께 쓰는 브랜드, 0.1t는 의류 쇼핑몰·브랜드 주력입니다. 의류 물량의 약 80%가 0.1t입니다.</p>
+      </div>
+      <div class="card">
+        <h3>타공</h3>
+        <p>지퍼 트랙이 아니라 지퍼 선 아래 상단 우측 원단에 뚫습니다. 지퍼를 닫을 때 공기가 빠져 부피가 줄어 포장 속도가 붙습니다. 추가 비용은 없습니다.</p>
+      </div>
+      <div class="card">
+        <h3>수량</h3>
+        <p>의류·일반은 3,000장부터 견적이 잡힙니다. 병원·한의원은 5,000장 기준, 공공의료기관은 10,000장 사례가 있습니다. 첫 제작은 동판 포함 10~15일입니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">자주 묻는 것</h2>
+    <details>
+      <summary>규격은 접은 옷에서 몇 cm를 더해야 하나요?</summary>
+      <p>접은 옷이 규격 안에 2~3cm 여유를 두고 들어가야 지퍼가 끝까지 잠깁니다. 세로는 지퍼 위 날개 끝까지 잰 길이라 실제로 옷이 들어가는 높이는 그보다 짧습니다. 이 계산기는 여유 2cm에 두께와 날개 1.5cm를 더합니다.</p>
+    </details>
+    <details>
+      <summary>두께는 무엇으로 골라야 하나요?</summary>
+      <p>의류는 0.1t가 기본입니다. 티셔츠·셔츠 1~2장처럼 가벼운 단품은 0.05t, 니트·맨투맨을 28×38cm와 35×45cm 두 규격에 나눠 담는 브랜드는 0.08t 사례가 있습니다. 계산 결과에는 입력한 두께에 맞춰 대안 두께를 함께 표시합니다.</p>
+    </details>
+    <details>
+      <summary>계산된 규격이 기존 규격과 다르면 어떻게 되나요?</summary>
+      <p>규격이 바뀌면 동판을 새로 만들어야 해서 첫 제작에 동판비가 붙습니다. 이미 만든 규격과 디자인으로 재주문하면 기존 동판을 쓰기 때문에 추가 동판비가 없습니다. 그래서 계산기는 실제 제작 규격 중 가장 가까운 것을 먼저 보여 줍니다.</p>
+    </details>
+    <details>
+      <summary>큰 봉투를 쓰면 더 안전한가요?</summary>
+      <p>그렇지 않습니다. 반팔처럼 부피가 작은 제품은 너무 큰 지퍼백에서 안에서 놀아 버립니다. 맨투맨은 30×40cm에서 지퍼가 타이트하고 35×45cm에서 여유가 생기는 것처럼, 상품마다 규격이 어느 정도 정해져 있습니다.</p>
+    </details>
+    <details>
+      <summary>계산값을 그대로 주문하면 되나요?</summary>
+      <p>아니요, 계산값은 상담 전 참고용 추정치입니다. 제품의 실제 부피와 접는 방식, 원단 특성에 따라 실제 제작 사양은 달라질 수 있으니 접은 제품 사진과 함께 상담에서 최종 규격·두께·납기(첫 제작 10~15일 / 리오더 7~10일, 시즌에 따라 변동 가능)를 확정한 뒤 진행합니다.</p>
+    </details>
+  </section>
+
+  <div class="cta">
+    <h2>계산한 사양으로 바로 상담하세요</h2>
+    <p>위 결과를 복사해 카카오톡 채널로 보내면 규격과 두께, 납기까지 같은 조건으로 안내합니다. 도안 파일 형식이 궁금하면 도안 가이드를 먼저 보세요.</p>
+    <div class="actions">
+      <a class="btn dark" href="http://pf.kakao.com/_mCxjJT/chat" target="_blank" rel="noopener noreferrer">카카오톡으로 견적 문의 ↗</a>
+      <a class="btn" href="./artwork-guide.html">로고 AI 도안 가이드 보기 →</a>
+      <a class="btn" href="./packaging-guide.html">포장재 선택 기준 보기 →</a>
+    </div>
+  </div>
+</main>
+<footer class="footer"><div class="wrap">© 청년지퍼백공장 · <a href="./">홈페이지로 돌아가기</a>
+<div class="biz-info"><span>상호 청년지퍼백공장</span><span>대표 김진우</span><span>사업자등록번호 774-02-01517</span><span>경기도 부천시 소사로177번길</span><span>전화 <a href="tel:01030577644">010-3057-7644</a></span><span>이메일 <a href="mailto:ceo@zipperbag.net">ceo@zipperbag.net</a></span></div>
+</div></footer>
+
+<script>
+(function () {
+  var ALLOW = 2;      // 접은 상품 여유 (사이트 기준 2~3cm의 최소값)
+  var WING = 1.5;     // 지퍼 위 날개 (사이트 기준 약 1.2~2cm, 규격 세로에 포함)
+  var STOCK = [
+    [12,24.5],[14,15],[14,24.5],[15,21.5],[17,23],[17,27],[18,23],[20,25],
+    [20,30],[23,30],[23,32],[25,30],[25,32],[25,35],[27,35],[28,38],[30,35],
+    [30,40],[31,44],[32,40],[35,43],[35,45],[36,50],[40,50]
+  ];
+  var MOQ = { apparel: "3,000장부터", medical: "5,000장부터", public: "10,000장부터" };
+  var PRINT = { black: "1도 동판인쇄 · 블랙", white: "1도 동판인쇄 · 화이트" };
+  var PRESETS = [
+    { id:"tee",    label:"반팔 티셔츠",     w:28, h:38, t:"0.08t", print:"black", use:"apparel", note:"28×38·35×45cm 두 규격, 1도 블랙, 각 10,000장 사례. 남자 XXL 반팔도 28×38cm에 여유 있게 들어갔습니다." },
+    { id:"sweat",  label:"맨투맨·후드",     w:35, h:45, t:"0.1t",  print:"black", use:"apparel", note:"사례에서 가장 많이 쓴 규격입니다. 맨투맨은 30×40cm에서 지퍼가 타이트하고 35×45cm에서 여유가 생깁니다." },
+    { id:"knit",   label:"니트·가디건",     w:32, h:40, t:"0.1t",  print:"black", use:"apparel", note:"32×40cm·1도 블랙·3,000장 사례입니다." },
+    { id:"outer",  label:"아우터·패딩",     w:40, h:50, t:"0.1t",  print:"black", use:"apparel", note:"40×50cm·1도 블랙·3,000장 사례입니다." },
+    { id:"boxy",   label:"박시핏 후드",     w:36, h:50, t:"0.1t",  print:"black", use:"apparel", note:"박시핏은 35×45cm에서 지퍼가 타이트할 수 있어 36×50cm로 작업한 사례입니다." },
+    { id:"kids",   label:"유아동복",        w:25, h:30, t:"0.1t",  print:"white", use:"apparel", note:"25×30cm·1도 화이트·3,000장 사례. 아우터처럼 부피가 있는 제품은 30×35cm를 함께 씁니다." },
+    { id:"socks",  label:"양말·소품",       w:17, h:23, t:"0.08t", print:"black", use:"apparel", note:"소품샵 8종(31×44~17×27cm)·0.08t·1도 블랙 사례 중 작은 규격입니다. 수량은 사이즈별 3,000~10,000장." },
+    { id:"pharm",  label:"병원·한의원 약봉투", w:20, h:25, t:"0.1t", print:"black", use:"medical", note:"한의원 약봉투 20×25cm·0.1t 사례입니다. 병원·한의원은 최소 5,000장 기준으로 안내합니다." }
+  ];
+
+  var el = {
+    w: document.getElementById("in-w"),
+    h: document.getElementById("in-h"),
+    t: document.getElementById("in-t"),
+    use: document.getElementById("in-use"),
+    print: document.getElementById("in-print"),
+    hole: document.getElementById("in-hole"),
+    presets: document.getElementById("presets"),
+    kicker: document.getElementById("r-kicker"),
+    size: document.getElementById("r-size"),
+    thick: document.getElementById("r-thick"),
+    alt: document.getElementById("r-alt"),
+    printRow: document.getElementById("r-print"),
+    moq: document.getElementById("r-moq"),
+    holeRow: document.getElementById("r-hole"),
+    calc: document.getElementById("r-calc"),
+    src: document.getElementById("r-src"),
+    copy: document.getElementById("copy-btn")
+  };
+  if (!el.w) return;
+
+  var state = { mode:"manual", preset:"tee", use:"apparel", print:"black" };
+
+  function fmt(n) {
+    var r = Math.round(n * 10) / 10;
+    return (r % 1 === 0) ? String(r) : r.toFixed(1);
+  }
+  function roundHalf(n) { return Math.ceil(n * 2) / 2; }
+  function num(input, min, max, fallback) {
+    var v = parseFloat(input.value);
+    if (!isFinite(v)) return fallback;
+    return Math.min(max, Math.max(min, v));
+  }
+  function matchStock(rw, rh) {
+    var fits = STOCK.filter(function (s) { return s[0] >= rw - 1 && s[1] >= rh - 1; });
+    fits.sort(function (a, b) { return (a[0] * a[1] - b[0] * b[1]) || (a[0] - b[0]); });
+    if (fits.length) return { w: fits[0][0], h: fits[0][1], custom: false };
+    return { w: Math.ceil(rw), h: Math.ceil(rh), custom: true };
+  }
+  function thickAlt(t) {
+    if (t <= 2) return "0.05t — 가벼운 단품";
+    if (t <= 4) return "0.08t — 니트·맨투맨 1~2장";
+    return "0.1t 유지 — 아우터·후드";
+  }
+  function presetById(id) {
+    for (var i = 0; i < PRESETS.length; i++) if (PRESETS[i].id === id) return PRESETS[i];
+    return PRESETS[0];
+  }
+
+  function render() {
+    var sizeW, sizeH, thick, altText, calcText, srcText, kicker;
+    if (state.mode === "preset") {
+      var p = presetById(state.preset);
+      sizeW = p.w; sizeH = p.h; thick = p.t;
+      altText = "사례 두께 " + p.t;
+      kicker = "실제 제작 사례";
+      calcText = p.label + " 사례 규격입니다. 접은 치수로 다시 계산하려면 위에 가로·세로·두께를 넣어 주세요.";
+      srcText = p.note;
+    } else if (el.w.value === "" || el.h.value === "" || el.t.value === "") {
+      el.size.textContent = "— × — cm";
+      el.kicker.textContent = "치수 입력 대기";
+      el.thick.textContent = "0.1t";
+      el.alt.textContent = "—";
+      el.printRow.textContent = PRINT[state.print];
+      el.moq.textContent = MOQ[state.use];
+      el.holeRow.textContent = el.hole.checked ? "상단 우측 포함 (무료)" : "없음";
+      el.calc.textContent = "접은 가로·세로·두께를 넣으면 규격을 계산합니다.";
+      el.src.textContent = "";
+      el.copy.dataset.text = "";
+      var c0 = el.presets.querySelectorAll("button");
+      for (var k = 0; k < c0.length; k++) c0[k].setAttribute("aria-pressed", "false");
+      return;
+    } else {
+      var w = num(el.w, 1, 100, 0);
+      var h = num(el.h, 1, 100, 0);
+      var t = num(el.t, 0.2, 20, 0);
+      var rw = roundHalf(w + ALLOW + t);
+      var rh = roundHalf(h + ALLOW + t + WING);
+      var m = matchStock(rw, rh);
+      sizeW = m.w; sizeH = m.h; thick = "0.1t";
+      altText = thickAlt(t);
+      kicker = "입력값 기준";
+      calcText = "가로 " + fmt(w) + " + 여유 2 + 두께 " + fmt(t) + " = " + fmt(rw) + "cm · 세로 " + fmt(h) + " + 여유 2 + 두께 " + fmt(t) + " + 날개 1.5 = " + fmt(rh) + "cm → " + (m.custom ? "기존 규격에 없어 1cm 단위로 올림 " : "가장 가까운 기존 규격 ") + fmt(sizeW) + "×" + fmt(sizeH) + "cm";
+      srcText = m.custom
+        ? "기존 제작 사례에 없는 규격입니다. 별도 규격 제작 가능 여부와 동판 조건은 상담에서 확인합니다."
+        : "이 규격은 홈페이지에 적힌 실제 제작 사례 중 하나입니다.";
+    }
+
+    el.size.textContent = fmt(sizeW) + " × " + fmt(sizeH) + " cm";
+    el.kicker.textContent = kicker;
+    el.thick.textContent = thick;
+    el.alt.textContent = altText;
+    el.printRow.textContent = PRINT[state.print];
+    el.moq.textContent = MOQ[state.use];
+    el.holeRow.textContent = el.hole.checked ? "상단 우측 포함 (무료)" : "없음";
+    el.calc.textContent = calcText;
+    el.src.textContent = srcText.replace(/\s+$/, "");
+
+    // 프리셋 눌림 상태
+    var chips = el.presets.querySelectorAll("button");
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].setAttribute("aria-pressed", String(state.mode === "preset" && chips[i].dataset.id === state.preset));
+    }
+
+    // 복사 버튼에 쓸 최신 값 보관
+    el.copy.dataset.text = buildText(sizeW, sizeH, thick, calcText);
+  }
+
+  function buildText(sizeW, sizeH, thick, calcText) {
+    var lines = [
+      "[청년지퍼백공장] 지퍼백 제작 문의",
+      "· 규격: " + fmt(sizeW) + " × " + fmt(sizeH) + "cm (가로 × 세로 / 세로는 지퍼 위 날개 끝까지)",
+      "· 원단: 맑은 투명 LDPE",
+      "· 두께: " + thick,
+      "· 인쇄: " + PRINT[state.print],
+      "· 수량: " + MOQ[state.use],
+      "· 타공: " + (el.hole.checked ? "상단 우측(지퍼 선 아래) 포함 · 추가 비용 없음" : "없음"),
+      "· 납기: 첫 제작 동판 포함 10~15일"
+    ];
+    if (state.mode === "manual") {
+      lines.push("· 계산 기준: 접은 " + fmt(num(el.w,1,100,0)) + " × " + fmt(num(el.h,1,100,0)) + " × 두께 " + fmt(num(el.t,0.2,20,0)) + "cm");
+    }
+    lines.push("· 계산: " + calcText);
+    lines.push("※ 위 수치는 계산기 참고용이며, 실제 제작 사양과 달라질 수 있어 상담 후 최종 확정됩니다.");
+    lines.push("문의: 카카오톡 채널 '청년지퍼백공장' · https://www.zipperbag.net/size-calculator.html");
+    return lines.join("\n");
+  }
+
+  function buildPresetButtons() {
+    for (var i = 0; i < PRESETS.length; i++) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "chip";
+      b.dataset.id = PRESETS[i].id;
+      b.setAttribute("aria-pressed", "false");
+      b.textContent = PRESETS[i].label;
+      el.presets.appendChild(b);
+    }
+  }
+
+  function copy(text) {
+    var label = "사양 복사";
+    function ok() {
+      el.copy.textContent = "복사됨 ✓";
+      setTimeout(function () { el.copy.textContent = label; }, 2000);
+    }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      document.body.appendChild(ta);
+      ta.select();
+      var done = false;
+      try { done = document.execCommand("copy"); } catch (e) { done = false; }
+      document.body.removeChild(ta);
+      if (done) { ok(); } else { el.copy.textContent = "복사가 막혔습니다 — 길게 눌러 선택"; }
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(ok, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  el.presets.addEventListener("click", function (e) {
+    var btn = e.target.closest("button[data-id]");
+    if (!btn) return;
+    var p = presetById(btn.dataset.id);
+    state.mode = "preset";
+    state.preset = p.id;
+    state.use = p.use;
+    state.print = p.print;
+    el.use.value = p.use;
+    el.print.value = p.print;
+    render();
+  });
+
+  [el.w, el.h, el.t].forEach(function (input) {
+    input.addEventListener("input", function () {
+      state.mode = "manual";
+      render();
+    });
+  });
+  el.use.addEventListener("change", function () { state.use = el.use.value; render(); });
+  el.print.addEventListener("change", function () { state.print = el.print.value; render(); });
+  el.hole.addEventListener("change", render);
+  el.copy.addEventListener("click", function () { copy(el.copy.dataset.text || ""); });
+
+  buildPresetButtons();
+  render();
+})();
+</script>
+</body>
+</html>
