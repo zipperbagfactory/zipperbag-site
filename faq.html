@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TXR2C9EYRY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TXR2C9EYRY');
+
+  // 견적 문의 진입과 카카오톡 채널 이동을 각각 별도 이벤트로 측정합니다.
+  document.addEventListener('click', function(event) {
+    var target = event.target;
+    var link = target && target.closest ? target.closest('a[href]') : null;
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    var isContactSection = href === '#contact' || href === './#contact' || href === '/#contact';
+    var isKakaoQuote = href.indexOf('pf.kakao.com/_mCxjJT') !== -1;
+    if (!isContactSection && !isKakaoQuote) return;
+    gtag('event', isKakaoQuote ? 'kakao_quote_click' : 'quote_click', {
+      link_text: (link.textContent || '').trim().slice(0, 80),
+      page_path: window.location.pathname,
+      link_url: href
+    });
+  });
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지퍼백 제작 자주 묻는 질문 29가지 | 청년지퍼백공장</title>
+<meta name="description" content="지퍼백 제작 최소수량과 단가·동판비, 인쇄 도안과 색상, 두께 0.05t·0.08t·0.1t와 타공·규격, 첫 제작 10~15일과 리오더 7~10일까지. 상담에서 자주 나오는 질문 29가지와 답을 한 페이지에 정리했습니다.">
+<link rel="canonical" href="https://www.zipperbag.net/faq.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="지퍼백 제작 자주 묻는 질문 29가지 | 청년지퍼백공장">
+<meta property="og:description" content="최소수량 3,000장·병원 5,000장, 1도 동판과 동판비, 두께와 타공, 첫 제작 10~15일과 리오더 7~10일까지 상담 질문을 정리했습니다.">
+<meta property="og:url" content="https://www.zipperbag.net/faq.html">
+<meta property="og:site_name" content="청년지퍼백공장">
+<meta property="og:image" content="https://www.zipperbag.net/hero_rolls_final.jpg">
+<meta property="og:image:alt" content="지퍼백 원단 롤이 쌓인 청년지퍼백공장 작업 현장">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="지퍼백 제작 자주 묻는 질문 29가지 | 청년지퍼백공장">
+<meta name="twitter:description" content="최소수량·동판비·도안·두께·납기·재주문까지, 상담에서 자주 나오는 질문과 답을 한 페이지에 정리했습니다.">
+<meta name="twitter:image" content="https://www.zipperbag.net/hero_rolls_final.jpg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"청년지퍼백공장","url":"https://www.zipperbag.net/","description":"브랜드와 쇼핑몰을 위한 PE 지퍼백 제작·인쇄 및 맞춤형 지퍼폴리백 제작 상담","sameAs":["https://blog.naver.com/zipperbagnet","https://blog.naver.com/gugirl77","https://blog.naver.com/zipperbag_net","https://zipperbag.tistory.com/","https://www.instagram.com/zipperbag.official/","http://pf.kakao.com/_mCxjJT"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"지퍼백 제작 자주 묻는 질문 29가지","url":"https://www.zipperbag.net/faq.html","description":"지퍼백 제작 최소수량과 단가·동판비, 인쇄 도안과 색상, 두께와 타공·규격, 납기와 재주문·출고까지 상담에서 자주 나오는 질문을 정리한 페이지입니다.","inLanguage":"ko","datePublished":"2026-12-14","dateModified":"2026-12-14","isPartOf":{"@type":"WebSite","name":"청년지퍼백공장","url":"https://www.zipperbag.net/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ko","url":"https://www.zipperbag.net/faq.html","name":"지퍼백 제작 자주 묻는 질문 29가지","mainEntity":[{"@type":"Question","name":"최소 주문 수량은 몇 장인가요?","acceptedAnswer":{"@type":"Answer","text":"의류·일반 작업은 3,000장부터 견적이 잡힙니다. 병원·한의원처럼 약봉투로 쓰는 곳은 5,000장 기준으로 안내드리고, 공공의료기관은 10,000장으로 진행한 사례도 있습니다. 규격·원단·사양에 따라 달라질 수 있어 상담에서 최종 수량을 확정합니다."}},{"@type":"Question","name":"병원 약봉투는 왜 5,000장부터인가요?","acceptedAnswer":{"@type":"Answer","text":"원단을 붙이고 동판을 새기고 인쇄기를 세팅하는 일은 수량과 상관없이 한 번씩 들어갑니다. 수량이 적으면 그 준비 비용이 장당으로 나눠지면서 로스 비중이 커지기 때문입니다. 병원·한의원은 5,000장 기준으로 안내하고, 실제 수량은 규격과 사양을 보고 상담에서 정합니다."}},{"@type":"Question","name":"3,000장보다 적게는 안 되나요?","acceptedAnswer":{"@type":"Answer","text":"3,000장 아래는 로스 비중이 커져서 상담에서 따로 봅니다. 소량으로 가는 방법은 세 가지입니다. 이미 쓰는 동판이 있으면 그 규격과 디자인을 유지하는 것, 인쇄를 로고 한 개로 줄이는 것, 이미 만들고 있는 규격에 맞추는 것. 이 중 하나라도 걸리면 훨씬 수월합니다."}},{"@type":"Question","name":"단가는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"금액은 규격·수량·인쇄 도수·동판 여부에 따라 달라져서 페이지에 정해 적지 않습니다. 담을 상품과 희망 수량, 인쇄 색을 카카오톡 채널로 보내 주시면 같은 조건으로 견적을 안내드립니다."}},{"@type":"Question","name":"동판비는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"동판은 인쇄 색상 하나에 한 장입니다. 검정 한 색이면 한 장, 검정과 흰색 두 색이면 두 장이고, 그만큼 견적이 달라집니다. 금액은 규격과 인쇄 도수에 따라 상담에서 안내드립니다."}},{"@type":"Question","name":"동판비는 언제 다시 나오나요?","acceptedAnswer":{"@type":"Answer","text":"같은 규격, 같은 디자인으로 재주문하면 기존 동판을 그대로 써서 추가 동판비가 없습니다. 규격이 바뀌거나 글자·그림이 바뀌면 새로 만들어야 하고, 사이즈를 1cm 줄인 것도 새로 파는 쪽입니다. 단계별로는 제작 공정 안내에 정리해 두었습니다. 실제 진행 가능 여부는 상담에서 최종 확인합니다."}},{"@type":"Question","name":"견적 문의할 때 무엇을 보내야 하나요?","acceptedAnswer":{"@type":"Answer","text":"담을 상품의 접은 가로·세로, 희망 수량, 인쇄 색과 넣을 문구, 도안 파일 보유 여부입니다. 규격이 아직 없으면 사이즈 계산기로 접은 치수부터 잡고, 로고 파일은 도안 가이드 형식에 맞춰 보내 주세요. 계산값과 접은 옷 사진을 함께 보내면 상담이 빨라집니다."}},{"@type":"Question","name":"첫 주문과 재주문의 견적은 무엇이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"첫 주문에는 동판을 새로 파는 비용이 붙고, 같은 규격·같은 디자인 재주문에는 붙지 않습니다. 납기도 첫 제작 10~15일, 리오더 7~10일로 갈립니다. 두 경우 모두 시즌과 공장 작업량에 따라 변동될 수 있습니다."}},{"@type":"Question","name":"로고 파일은 어떤 형식으로 보내야 하나요?","acceptedAnswer":{"@type":"Answer","text":"AI를 우선으로 하고 PDF·SVG 벡터도 됩니다. 글자는 전체 아웃라인(윤곽선)을 적용하고, 이미지는 링크가 아니라 파일에 포함해 주세요. 벡터가 없으면 해상도 높은 PNG·JPG로 상담하되, 실제 인쇄 크기에서 선이 살아나는지 확인한 뒤 진행합니다."}},{"@type":"Question","name":"사진이나 그라데이션이 들어간 로고도 인쇄되나요?","acceptedAnswer":{"@type":"Answer","text":"1도 동판은 잉크 한 색을 판에 새겨 찍는 방식이라 색이 여러 단계로 겹치는 사진과 그라데이션은 그대로 옮기지 못합니다. 한 색의 선·면·점으로 단순화해 다시 그린 도안으로 진행합니다."}},{"@type":"Question","name":"몇 도까지 인쇄할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"주력은 1도 블랙 동판인쇄입니다. 2도 이상도 가능하지만 색이 늘면 동판과 인쇄 준비가 함께 늘어나서 제작 수량과 같이 상담합니다. 투명 원단 위에서는 검정과 흰색 계열을 먼저 권합니다."}},{"@type":"Question","name":"블랙과 화이트 중 어떤 색이 좋나요?","acceptedAnswer":{"@type":"Answer","text":"어두운 옷을 주로 담는 브랜드는 화이트, 로고 선이 가늘거나 글자가 많으면 블랙이 유리합니다. 투명 원단 위에서 두 색이 가장 또렷하게 읽히고, 모니터에서 고른 유채색은 원단 위에서 다르게 보이는 경우가 많아 리오더 때 무채색으로 바꾸는 일이 흔합니다."}},{"@type":"Question","name":"로고는 봉투 어디에 넣어야 하나요?","acceptedAnswer":{"@type":"Answer","text":"가운데에 로고, 아래 한 줄에 사이트 주소나 인스타그램 계정·QR·세탁 안내를 넣는 구성이 가장 많습니다. 지퍼 위 날개와 지퍼 선 아래 이음부, 상단 우측 타공 자리, 좌우·하단 가장자리 접합부는 비워 둡니다."}},{"@type":"Question","name":"글자가 작으면 봉투에서 안 보이지 않나요?","acceptedAnswer":{"@type":"Answer","text":"화면에서 크게 보이던 글씨가 봉투에서는 안 읽히는 경우가 많습니다. 글자가 많을수록 실제 인쇄 크기로 출력해 읽히는지 먼저 확인해 주세요. 옷을 담고 지퍼를 닫은 상태로 사진을 찍어 보면 접힌 옷에 가리는 자리도 함께 보입니다."}},{"@type":"Question","name":"인쇄가 묻어나거나 떨어지지 않나요?","acceptedAnswer":{"@type":"Answer","text":"인쇄에서 가장 신경 쓰는 부분이 잉크가 떨어지거나 다른 봉투에 묻어나지 않게 하는 것입니다. 이건 사진으로 확인이 안 되니, 이전에 만든 봉투가 있으면 한 장 보내 주시면 제일 정확합니다. 인쇄 뒤에는 건조와 검수를 거쳐 잉크가 떨어지지 않는 상태로 마무리합니다."}},{"@type":"Question","name":"두께는 무엇으로 골라야 하나요?","acceptedAnswer":{"@type":"Answer","text":"0.05t는 기본 두께로 가볍고 잘 접힙니다. 0.08t는 중형 의류나 두 규격을 함께 쓰는 브랜드에 맞고, 0.1t는 의류 쇼핑몰·브랜드 주력으로 의류 물량의 약 80%가 이 두께입니다. 티셔츠·셔츠 1~2장처럼 가벼운 단품은 0.05t 사례가 있습니다."}},{"@type":"Question","name":"무광이나 불투명 원단도 되나요?","acceptedAnswer":{"@type":"Answer","text":"원단은 맑은 투명 LDPE만 씁니다. 무광·불투명·유백 원단은 제작하지 않습니다. 투명하기 때문에 담긴 옷 색이 그대로 배경이 되고, 인쇄 색도 그 위에서 보이는 색으로 정해야 합니다."}},{"@type":"Question","name":"규격은 어떻게 정하나요?","acceptedAnswer":{"@type":"Answer","text":"접은 옷이 규격 안에 2~3cm 여유를 두고 들어가야 지퍼가 끝까지 잠깁니다. 세로는 지퍼 위 날개(약 1.2~2cm) 끝까지 잰 길이라 실제로 옷이 들어가는 높이는 그보다 짧습니다. 접은 가로·세로·두께를 넣으면 규격을 잡아 주는 사이즈 계산기를 먼저 써 보세요."}},{"@type":"Question","name":"자주 쓰는 규격이 있나요?","acceptedAnswer":{"@type":"Answer","text":"35×45cm가 가장 많이 쓰이고, 30×40cm·28×38cm·25×30cm·20×25cm·17×23cm 같은 규격도 실제 제작 사례가 있습니다. 이미 만든 규격 중에 맞는 것이 있으면 동판을 다시 만들지 않아도 되니, 규격을 새로 잡기 전에 사이즈 계산기에서 비교해 보세요."}},{"@type":"Question","name":"타공(공기구멍)은 추가 비용이 있나요?","acceptedAnswer":{"@type":"Answer","text":"없습니다. 상단 우측, 지퍼 선 아래 원단에 뚫고 필요 없으면 빼고 제작합니다. 지퍼 트랙에 뚫으면 그 봉투는 다시 못 쓰기 때문에 위치가 정해져 있습니다. 매장에 걸어 두거나 오래 보관할 때는 넣고, 택배로만 나가면 빼는 경우가 많습니다."}},{"@type":"Question","name":"큰 봉투를 쓰면 더 안전하지 않나요?","acceptedAnswer":{"@type":"Answer","text":"그렇지 않습니다. 반팔처럼 부피가 작은 제품은 큰 봉투 안에서 놀아 버립니다. 맨투맨은 30×40cm에서 지퍼가 타이트하고 35×45cm에서 여유가 생기는 것처럼 상품마다 규격이 어느 정도 정해져 있습니다."}},{"@type":"Question","name":"계산값 그대로 주문하면 되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 계산값은 상담 전 참고용 추정치입니다. 제품의 실제 부피와 접는 방식, 원단 특성에 따라 사양이 달라질 수 있어 접은 제품 사진과 함께 상담에서 규격·두께·납기를 확정한 뒤 진행합니다."}},{"@type":"Question","name":"제작 기간은 얼마나 걸리나요?","acceptedAnswer":{"@type":"Answer","text":"첫 제작은 동판 제작을 포함해 10~15일, 같은 규격·같은 디자인의 리오더는 7~10일이 기준입니다. 시즌과 공장 작업량에 따라 변동될 수 있어 희망 납기일이 있으면 상담에서 먼저 확인합니다."}},{"@type":"Question","name":"쇼핑몰 오픈 전에는 언제 발주해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"오픈 날짜에서 첫 제작 10~15일을 빼고, 로스 확률을 보수적으로 계산해 더 여유 있게 잡는 편이 안전합니다. 오픈 준비 순서와 발주 시점은 오픈 전 포장재 준비 글에 정리해 두었습니다."}},{"@type":"Question","name":"리오더는 왜 더 빠른가요?","acceptedAnswer":{"@type":"Answer","text":"첫 제작에 붙는 동판 제작 단계가 빠지기 때문입니다. 남는 단계는 원단 준비와 인쇄, 지퍼 가공, 건조·검수·출고입니다. 제작 공정 안내에서 단계별로 볼 수 있습니다."}},{"@type":"Question","name":"재주문할 때 동판은 그대로 쓰나요?","acceptedAnswer":{"@type":"Answer","text":"같은 규격, 같은 디자인이면 기존 동판을 그대로 써서 추가 동판비 없이 진행할 수 있습니다. 규격이 1cm라도 달라지거나 문구·디자인이 바뀌면 새 동판을 제작해야 합니다. 실제 재사용 가능 여부는 상담에서 최종 확인합니다."}},{"@type":"Question","name":"두께나 타공만 바꾸면 동판을 새로 만들어야 하나요?","acceptedAnswer":{"@type":"Answer","text":"두께와 타공은 동판과 따로 움직입니다. 인쇄 도수를 정한 뒤에도 바꿀 수 있습니다. 다만 동판은 봉투 규격에 맞춰 나오기 때문에 가로·세로가 바뀌면 두께를 그대로 두어도 새로 제작합니다."}},{"@type":"Question","name":"제작 중에 규격이나 문구를 바꾸면 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"동판을 다시 새겨야 해서 일정이 그대로 밀립니다. 첫 제작 10~15일은 동판이 들어가는 기간이라, 발주 전에 규격과 인쇄 문구를 확정해 두는 것이 일정을 지키는 방법입니다."}},{"@type":"Question","name":"출고는 어디로 하나요?","acceptedAnswer":{"@type":"Answer","text":"브랜드 사무실이나 지정한 3PL 물류창고로 직납하는 방식이 가능합니다. 창고 직납은 입고 가능한 날짜와 박스별 수량, 외부 표기, 입고예약 필요 여부를 창고에 미리 확인해야 합니다. 납품지가 정해져 있으면 상담 때 주소를 함께 알려 주세요."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.zipperbag.net/"},{"@type":"ListItem","position":2,"name":"자주 묻는 질문","item":"https://www.zipperbag.net/faq.html"}]}</script>
+<style>
+:root{--ink:#171917;--muted:#666b66;--paper:#f5f4ef;--line:#dedfd8;--lime:#d7f36a;--blue:#123f78;--cyan:#168cc8;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.75;overflow-wrap:break-word}
+a{color:inherit;text-underline-offset:3px}
+.wrap{width:min(940px,calc(100% - 40px));margin:auto}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:900;font-size:19px;letter-spacing:-.7px;text-decoration:none;white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:14px;font-size:12.5px;font-weight:750}
+.nav-links a{text-decoration:none;border-bottom:1px solid transparent;white-space:nowrap}
+.nav-links a:hover{border-color:var(--ink)}
+.nav-links a[aria-current="page"]{border-color:var(--ink)}
+.nav-cta{background:var(--ink);color:#fff;border-bottom:0!important;padding:10px 14px;min-height:40px;display:inline-flex;align-items:center;margin-left:2px}
+.hero{padding:54px 0 30px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:1.4px;color:var(--muted);margin:0}
+h1{font-size:clamp(28px,5.2vw,46px);letter-spacing:-1.6px;line-height:1.24;margin:12px 0 18px;word-break:keep-all}
+.lead{font-size:17px;color:var(--muted);max-width:760px;margin:0 0 20px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;padding:0;list-style:none}
+.facts li{background:#fff;border:1px solid var(--line);padding:8px 12px;font-size:12.5px;font-weight:750;letter-spacing:-.2px}
+.section{padding:30px 0;border-top:1px solid var(--line)}
+h2{font-size:25px;letter-spacing:-.8px;line-height:1.3;margin:6px 0 14px}
+h3{font-size:17px;letter-spacing:-.4px;margin:22px 0 8px}
+p{margin:0 0 14px}
+ul,ol{margin:8px 0 14px;padding-left:22px}
+li{margin-bottom:7px}
+.table-scroll{overflow-x:auto;border:1px solid var(--line);background:#fff;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}
+th,td{padding:11px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#ecede6;font-size:12px;letter-spacing:-.2px;white-space:nowrap;font-weight:800}
+tr:last-child td{border-bottom:0}
+.cta{background:var(--lime);padding:32px 28px;margin:26px 0 60px}
+.cta h2{margin:0 0 10px}
+.cta p{font-size:14px;margin:0 0 14px;max-width:560px}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 18px;border:1px solid var(--ink);font:inherit;font-size:13px;font-weight:800;text-decoration:none;cursor:pointer;background:#fff;color:var(--ink)}
+.btn.dark{background:var(--ink);color:#fff}
+.btn:hover{opacity:.86}
+.notice{font-size:12px;color:var(--muted)}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:8px}
+.links a{background:#fff;border:1px solid var(--line);padding:16px;text-decoration:none;display:block}
+.links b{display:block;font-size:14px;letter-spacing:-.3px;margin-bottom:4px}
+.links span{font-size:12px;color:var(--muted)}
+.links a:hover{border-color:var(--ink)}
+.footer{background:var(--ink);color:#fff;padding:24px 0;font-size:12px}
+.footer a{color:#fff}
+.biz-info{margin-top:6px;font-size:11px;line-height:1.7;display:flex;flex-wrap:wrap;gap:2px 12px}
+@media(max-width:820px){.links{grid-template-columns:1fr}}
+@media(max-width:700px){
+  .nav{flex-wrap:wrap;gap:8px 12px;padding:14px 0}
+  .nav-links{width:100%;display:flex;flex-wrap:wrap;gap:8px 16px;white-space:nowrap;padding:2px 0 4px;font-size:12.5px}
+  .nav-links a{flex:0 0 auto;padding:4px 0}
+  .nav-cta{margin-left:0;padding:9px 13px;margin-top:2px}
+}
+@media(max-width:600px){
+  .wrap{width:calc(100% - 28px)}
+  .nav{padding:16px 0}
+  .brand{font-size:17px}
+  .hero{padding:38px 0 24px}
+  .lead{font-size:15px}
+  h2{font-size:21px}
+  .section{padding:24px 0}
+  .cta{padding:24px 18px;margin-bottom:44px}
+}
+.qatool{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);padding:12px 14px;margin:20px 0 12px}
+.qatool p{margin:0;font-size:12.5px;color:var(--muted);font-weight:700}
+.qatool .btns{display:flex;gap:8px;flex-wrap:wrap}
+.qabtn{min-height:40px;padding:9px 14px;border:1px solid var(--ink);background:#fff;color:var(--ink);font:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
+.qabtn:hover{background:var(--ink);color:#fff}
+.jump{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 4px;padding:0;list-style:none}
+.jump li{margin:0}
+.jump a{display:block;height:100%;background:#fff;border:1px solid var(--line);padding:13px 14px;text-decoration:none}
+.jump a:hover{border-color:var(--ink)}
+.jump b{display:block;font-size:10.5px;font-weight:900;letter-spacing:1px;color:var(--muted);margin-bottom:5px}
+.jump span{display:block;font-size:13.5px;font-weight:800;letter-spacing:-.3px;line-height:1.45}
+.jump em{display:block;font-style:normal;font-size:11.5px;color:var(--muted);margin-top:6px}
+.part{scroll-margin-top:16px}
+.part-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:6px}
+.part-no{flex:0 0 auto;font-size:11.5px;font-weight:900;letter-spacing:1px;background:var(--ink);color:#fff;padding:7px 9px;margin-top:6px}
+.part-head h2{margin:0}
+.part-desc{font-size:13.5px;color:var(--muted);margin:4px 0 16px;padding-left:2px}
+.faq-list{display:grid;gap:9px}
+details.qa{background:#fff;border:1px solid var(--line)}
+details.qa summary{cursor:pointer;list-style:none;display:flex;gap:12px;align-items:flex-start;padding:15px 16px;font-weight:800;font-size:15px;letter-spacing:-.3px;line-height:1.55}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary .qno{flex:0 0 auto;font-size:11.5px;font-weight:900;color:var(--muted);letter-spacing:.6px;padding-top:4px;min-width:26px}
+details.qa summary .qt{flex:1}
+details.qa summary .plus{flex:0 0 auto;font-weight:800;color:var(--muted);font-size:19px;line-height:1.1}
+details.qa summary .plus::after{content:"+"}
+details.qa[open]{border-color:var(--ink)}
+details.qa[open] summary .plus::after{content:"–"}
+details.qa[open] summary .plus{color:var(--ink)}
+.ans{padding:0 18px 16px 54px;font-size:13.5px;color:#3f443f;line-height:1.8}
+.ans p{margin:0}
+.ans a{color:var(--blue);text-decoration:underline}
+.faq-note{font-size:12px;color:var(--muted);margin:14px 0 0}
+@media(max-width:820px){.jump{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){
+  .jump{grid-template-columns:1fr}
+  .jump em{display:none}
+  details.qa summary{padding:14px;font-size:14px;gap:8px}
+  .ans{padding:0 14px 14px 14px;font-size:13px}
+  .part-head{gap:10px}
+  .qatool{padding:11px 12px}
+  .qabtn{flex:1 1 auto}
+}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="./">청년지퍼백공장</a>
+  <nav class="nav-links" aria-label="주요 메뉴">
+    <a href="./process.html">제작 공정</a>
+    <a href="./faq.html" aria-current="page">자주 묻는 질문</a>
+    <a href="./size-calculator.html">사이즈 계산기</a>
+    <a href="./artwork-guide.html">도안 가이드</a>
+    <a href="./journal.html">제작저널</a>
+    <a class="nav-cta" href="http://pf.kakao.com/_mCxjJT/chat" target="_blank" rel="noopener noreferrer">견적 문의</a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">FAQ · 제작 문의 총정리</p>
+    <h1>지퍼백 제작,<br>자주 묻는 질문 29가지</h1>
+    <p class="lead">최소수량과 동판비, 인쇄 도안과 색, 두께와 타공, 납기와 재주문까지. 상담에서 가장 많이 나오는 질문을 네 파트로 묶었습니다. 답은 지금 사이트에 적힌 제작 기준 안에서만 정리했고, 규격과 사양에 따라 갈리는 부분은 상담에서 확정한다고 표시해 두었습니다.</p>
+    <ul class="facts">
+      <li>3,000장 · 병원 5,000장</li>
+      <li>0.05 · 0.08 · 0.1t</li>
+      <li>1도 동판</li>
+      <li>첫 제작 10~15일</li>
+      <li>리오더 7~10일</li>
+    </ul>
+  </section>
+
+  <div class="qatool">
+    <p>29문항 · 필요한 파트만 펼쳐 보세요</p>
+    <div class="btns">
+      <button type="button" class="qabtn" id="open-all">전체 펼치기</button>
+      <button type="button" class="qabtn" id="close-all">전체 접기</button>
+    </div>
+  </div>
+  <ol class="jump">
+      <li><a href="#q1"><b>01</b><span>최소수량 · 단가 · 동판비</span><em>8문항</em></a></li>
+      <li><a href="#q2"><b>02</b><span>인쇄 · 도안 · 색상</span><em>7문항</em></a></li>
+      <li><a href="#q3"><b>03</b><span>두께 · 타공 · 규격</span><em>7문항</em></a></li>
+      <li><a href="#q4"><b>04</b><span>납기 · 재주문 · 출고</span><em>7문항</em></a></li>
+  </ol>
+
+  <section class="section part" id="q1" aria-labelledby="q1-title">
+    <div class="part-head"><span class="part-no">PART 1</span><h2 id="q1-title">최소수량 · 단가 · 동판비</h2></div>
+    <p class="part-desc">견적을 받기 전에 가장 먼저 걸리는 것들이 수량과 돈입니다.</p>
+    <div class="faq-list">
+      <details class="qa" open>
+        <summary><span class="qno">Q1</span><span class="qt">최소 주문 수량은 몇 장인가요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>의류·일반 작업은 3,000장부터 견적이 잡힙니다. 병원·한의원처럼 약봉투로 쓰는 곳은 5,000장 기준으로 안내드리고, 공공의료기관은 10,000장으로 진행한 사례도 있습니다. 규격·원단·사양에 따라 달라질 수 있어 상담에서 최종 수량을 확정합니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q2</span><span class="qt">병원 약봉투는 왜 5,000장부터인가요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>원단을 붙이고 동판을 새기고 인쇄기를 세팅하는 일은 수량과 상관없이 한 번씩 들어갑니다. 수량이 적으면 그 준비 비용이 장당으로 나눠지면서 로스 비중이 커지기 때문입니다. 병원·한의원은 5,000장 기준으로 안내하고, 실제 수량은 규격과 사양을 보고 상담에서 정합니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q3</span><span class="qt">3,000장보다 적게는 안 되나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>3,000장 아래는 로스 비중이 커져서 상담에서 따로 봅니다. 소량으로 가는 방법은 세 가지입니다. 이미 쓰는 동판이 있으면 그 규격과 디자인을 유지하는 것, 인쇄를 로고 한 개로 줄이는 것, 이미 만들고 있는 규격에 맞추는 것. 이 중 하나라도 걸리면 훨씬 수월합니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q4</span><span class="qt">단가는 얼마인가요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>금액은 규격·수량·인쇄 도수·동판 여부에 따라 달라져서 페이지에 정해 적지 않습니다. 담을 상품과 희망 수량, 인쇄 색을 <a href="http://pf.kakao.com/_mCxjJT/chat" target="_blank" rel="noopener noreferrer">카카오톡 채널</a>로 보내 주시면 같은 조건으로 견적을 안내드립니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q5</span><span class="qt">동판비는 얼마인가요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>동판은 인쇄 색상 하나에 한 장입니다. 검정 한 색이면 한 장, 검정과 흰색 두 색이면 두 장이고, 그만큼 견적이 달라집니다. 금액은 규격과 인쇄 도수에 따라 상담에서 안내드립니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q6</span><span class="qt">동판비는 언제 다시 나오나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>같은 규격, 같은 디자인으로 재주문하면 기존 동판을 그대로 써서 추가 동판비가 없습니다. 규격이 바뀌거나 글자·그림이 바뀌면 새로 만들어야 하고, 사이즈를 1cm 줄인 것도 새로 파는 쪽입니다. 단계별로는 <a href="./process.html">제작 공정 안내</a>에 정리해 두었습니다. 실제 진행 가능 여부는 상담에서 최종 확인합니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q7</span><span class="qt">견적 문의할 때 무엇을 보내야 하나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>담을 상품의 접은 가로·세로, 희망 수량, 인쇄 색과 넣을 문구, 도안 파일 보유 여부입니다. 규격이 아직 없으면 <a href="./size-calculator.html">사이즈 계산기</a>로 접은 치수부터 잡고, 로고 파일은 <a href="./artwork-guide.html">도안 가이드</a> 형식에 맞춰 보내 주세요. 계산값과 접은 옷 사진을 함께 보내면 상담이 빨라집니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q8</span><span class="qt">첫 주문과 재주문의 견적은 무엇이 다른가요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>첫 주문에는 동판을 새로 파는 비용이 붙고, 같은 규격·같은 디자인 재주문에는 붙지 않습니다. 납기도 첫 제작 10~15일, 리오더 7~10일로 갈립니다. 두 경우 모두 시즌과 공장 작업량에 따라 변동될 수 있습니다.</p></div>
+      </details>
+    </div>
+  </section>
+  <section class="section part" id="q2" aria-labelledby="q2-title">
+    <div class="part-head"><span class="part-no">PART 2</span><h2 id="q2-title">인쇄 · 도안 · 색상</h2></div>
+    <p class="part-desc">도안을 보내고 색을 고를 때 다시 확인하게 되는 것들입니다.</p>
+    <div class="faq-list">
+      <details class="qa">
+        <summary><span class="qno">Q9</span><span class="qt">로고 파일은 어떤 형식으로 보내야 하나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>AI를 우선으로 하고 PDF·SVG 벡터도 됩니다. 글자는 전체 아웃라인(윤곽선)을 적용하고, 이미지는 링크가 아니라 파일에 포함해 주세요. 벡터가 없으면 해상도 높은 PNG·JPG로 상담하되, 실제 인쇄 크기에서 선이 살아나는지 확인한 뒤 진행합니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q10</span><span class="qt">사진이나 그라데이션이 들어간 로고도 인쇄되나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>1도 동판은 잉크 한 색을 판에 새겨 찍는 방식이라 색이 여러 단계로 겹치는 사진과 그라데이션은 그대로 옮기지 못합니다. 한 색의 선·면·점으로 단순화해 다시 그린 도안으로 진행합니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q11</span><span class="qt">몇 도까지 인쇄할 수 있나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>주력은 1도 블랙 동판인쇄입니다. 2도 이상도 가능하지만 색이 늘면 동판과 인쇄 준비가 함께 늘어나서 제작 수량과 같이 상담합니다. 투명 원단 위에서는 검정과 흰색 계열을 먼저 권합니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q12</span><span class="qt">블랙과 화이트 중 어떤 색이 좋나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>어두운 옷을 주로 담는 브랜드는 화이트, 로고 선이 가늘거나 글자가 많으면 블랙이 유리합니다. 투명 원단 위에서 두 색이 가장 또렷하게 읽히고, 모니터에서 고른 유채색은 원단 위에서 다르게 보이는 경우가 많아 리오더 때 무채색으로 바꾸는 일이 흔합니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q13</span><span class="qt">로고는 봉투 어디에 넣어야 하나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>가운데에 로고, 아래 한 줄에 사이트 주소나 인스타그램 계정·QR·세탁 안내를 넣는 구성이 가장 많습니다. 지퍼 위 날개와 지퍼 선 아래 이음부, 상단 우측 타공 자리, 좌우·하단 가장자리 접합부는 비워 둡니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q14</span><span class="qt">글자가 작으면 봉투에서 안 보이지 않나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>화면에서 크게 보이던 글씨가 봉투에서는 안 읽히는 경우가 많습니다. 글자가 많을수록 실제 인쇄 크기로 출력해 읽히는지 먼저 확인해 주세요. 옷을 담고 지퍼를 닫은 상태로 사진을 찍어 보면 접힌 옷에 가리는 자리도 함께 보입니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q15</span><span class="qt">인쇄가 묻어나거나 떨어지지 않나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>인쇄에서 가장 신경 쓰는 부분이 잉크가 떨어지거나 다른 봉투에 묻어나지 않게 하는 것입니다. 이건 사진으로 확인이 안 되니, 이전에 만든 봉투가 있으면 한 장 보내 주시면 제일 정확합니다. 인쇄 뒤에는 건조와 검수를 거쳐 잉크가 떨어지지 않는 상태로 마무리합니다.</p></div>
+      </details>
+    </div>
+  </section>
+  <section class="section part" id="q3" aria-labelledby="q3-title">
+    <div class="part-head"><span class="part-no">PART 3</span><h2 id="q3-title">두께 · 타공 · 규격</h2></div>
+    <p class="part-desc">봉투가 서는 느낌과 포장 속도를 바꾸는 조건들입니다.</p>
+    <div class="faq-list">
+      <details class="qa">
+        <summary><span class="qno">Q16</span><span class="qt">두께는 무엇으로 골라야 하나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>0.05t는 기본 두께로 가볍고 잘 접힙니다. 0.08t는 중형 의류나 두 규격을 함께 쓰는 브랜드에 맞고, 0.1t는 의류 쇼핑몰·브랜드 주력으로 의류 물량의 약 80%가 이 두께입니다. 티셔츠·셔츠 1~2장처럼 가벼운 단품은 0.05t 사례가 있습니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q17</span><span class="qt">무광이나 불투명 원단도 되나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>원단은 맑은 투명 LDPE만 씁니다. 무광·불투명·유백 원단은 제작하지 않습니다. 투명하기 때문에 담긴 옷 색이 그대로 배경이 되고, 인쇄 색도 그 위에서 보이는 색으로 정해야 합니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q18</span><span class="qt">규격은 어떻게 정하나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>접은 옷이 규격 안에 2~3cm 여유를 두고 들어가야 지퍼가 끝까지 잠깁니다. 세로는 지퍼 위 날개(약 1.2~2cm) 끝까지 잰 길이라 실제로 옷이 들어가는 높이는 그보다 짧습니다. 접은 가로·세로·두께를 넣으면 규격을 잡아 주는 <a href="./size-calculator.html">사이즈 계산기</a>를 먼저 써 보세요.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q19</span><span class="qt">자주 쓰는 규격이 있나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>35×45cm가 가장 많이 쓰이고, 30×40cm·28×38cm·25×30cm·20×25cm·17×23cm 같은 규격도 실제 제작 사례가 있습니다. 이미 만든 규격 중에 맞는 것이 있으면 동판을 다시 만들지 않아도 되니, 규격을 새로 잡기 전에 <a href="./size-calculator.html">사이즈 계산기</a>에서 비교해 보세요.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q20</span><span class="qt">타공(공기구멍)은 추가 비용이 있나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>없습니다. 상단 우측, 지퍼 선 아래 원단에 뚫고 필요 없으면 빼고 제작합니다. 지퍼 트랙에 뚫으면 그 봉투는 다시 못 쓰기 때문에 위치가 정해져 있습니다. 매장에 걸어 두거나 오래 보관할 때는 넣고, 택배로만 나가면 빼는 경우가 많습니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q21</span><span class="qt">큰 봉투를 쓰면 더 안전하지 않나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>그렇지 않습니다. 반팔처럼 부피가 작은 제품은 큰 봉투 안에서 놀아 버립니다. 맨투맨은 30×40cm에서 지퍼가 타이트하고 35×45cm에서 여유가 생기는 것처럼 상품마다 규격이 어느 정도 정해져 있습니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q22</span><span class="qt">계산값 그대로 주문하면 되나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>아니요. 계산값은 상담 전 참고용 추정치입니다. 제품의 실제 부피와 접는 방식, 원단 특성에 따라 사양이 달라질 수 있어 접은 제품 사진과 함께 상담에서 규격·두께·납기를 확정한 뒤 진행합니다.</p></div>
+      </details>
+    </div>
+  </section>
+  <section class="section part" id="q4" aria-labelledby="q4-title">
+    <div class="part-head"><span class="part-no">PART 4</span><h2 id="q4-title">납기 · 재주문 · 출고</h2></div>
+    <p class="part-desc">일정을 잡고 다시 주문할 때 확인할 것들입니다.</p>
+    <div class="faq-list">
+      <details class="qa">
+        <summary><span class="qno">Q23</span><span class="qt">제작 기간은 얼마나 걸리나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>첫 제작은 동판 제작을 포함해 10~15일, 같은 규격·같은 디자인의 리오더는 7~10일이 기준입니다. 시즌과 공장 작업량에 따라 변동될 수 있어 희망 납기일이 있으면 상담에서 먼저 확인합니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q24</span><span class="qt">쇼핑몰 오픈 전에는 언제 발주해야 하나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>오픈 날짜에서 첫 제작 10~15일을 빼고, 로스 확률을 보수적으로 계산해 더 여유 있게 잡는 편이 안전합니다. 오픈 준비 순서와 발주 시점은 <a href="./journal-open-prep-timing.html">오픈 전 포장재 준비 글</a>에 정리해 두었습니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q25</span><span class="qt">리오더는 왜 더 빠른가요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>첫 제작에 붙는 동판 제작 단계가 빠지기 때문입니다. 남는 단계는 원단 준비와 인쇄, 지퍼 가공, 건조·검수·출고입니다. <a href="./process.html">제작 공정 안내</a>에서 단계별로 볼 수 있습니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q26</span><span class="qt">재주문할 때 동판은 그대로 쓰나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>같은 규격, 같은 디자인이면 기존 동판을 그대로 써서 추가 동판비 없이 진행할 수 있습니다. 규격이 1cm라도 달라지거나 문구·디자인이 바뀌면 새 동판을 제작해야 합니다. 실제 재사용 가능 여부는 상담에서 최종 확인합니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q27</span><span class="qt">두께나 타공만 바꾸면 동판을 새로 만들어야 하나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>두께와 타공은 동판과 따로 움직입니다. 인쇄 도수를 정한 뒤에도 바꿀 수 있습니다. 다만 동판은 봉투 규격에 맞춰 나오기 때문에 가로·세로가 바뀌면 두께를 그대로 두어도 새로 제작합니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q28</span><span class="qt">제작 중에 규격이나 문구를 바꾸면 어떻게 되나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>동판을 다시 새겨야 해서 일정이 그대로 밀립니다. 첫 제작 10~15일은 동판이 들어가는 기간이라, 발주 전에 규격과 인쇄 문구를 확정해 두는 것이 일정을 지키는 방법입니다.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span class="qno">Q29</span><span class="qt">출고는 어디로 하나요?</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="ans"><p>브랜드 사무실이나 지정한 3PL 물류창고로 직납하는 방식이 가능합니다. 창고 직납은 입고 가능한 날짜와 박스별 수량, 외부 표기, 입고예약 필요 여부를 창고에 미리 확인해야 합니다. 납품지가 정해져 있으면 상담 때 주소를 함께 알려 주세요.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="next" aria-labelledby="next-title">
+    <h2 id="next-title">답을 찾지 못했다면</h2>
+    <p>수량과 규격, 도안이 정해지지 않았어도 괜찮습니다. 담을 상품과 희망 납기만 알려 주시면 확인할 항목부터 함께 정리합니다.</p>
+    <div class="links">
+      <a href="./process.html"><b>제작 공정 4단계</b><span>상담부터 동판·인쇄·검수·출고까지, 첫 제작과 리오더 일정 비교</span></a>
+      <a href="./size-calculator.html"><b>사이즈 계산기</b><span>접은 옷의 가로·세로·두께로 규격과 두께, 타공, 최소 수량 계산</span></a>
+      <a href="./artwork-guide.html"><b>로고 AI 도안 가이드</b><span>전달 형식, 아웃라인, 1도 인쇄 기준과 인쇄 안전 여백</span></a>
+    </div>
+    <p class="faq-note">이 페이지의 수량·기간은 현재 사이트 제작 기준이며, 규격·원단·사양에 따라 달라질 수 있습니다. 최종 조건은 상담에서 확정합니다.</p>
+  </section>
+
+  <div class="cta">
+    <h2>질문이 남아 있으면 그대로 물어보세요</h2>
+    <p>담을 상품 사진과 희망 수량, 넣을 문구를 카카오톡 채널로 보내 주세요. 규격과 동판, 납기를 같은 조건으로 정리해 안내합니다.</p>
+    <div class="actions">
+      <a class="btn dark" href="http://pf.kakao.com/_mCxjJT/chat" target="_blank" rel="noopener noreferrer">카카오톡으로 상담하기 ↗</a>
+      <a class="btn" href="./process.html">제작 공정 보기 →</a>
+    </div>
+  </div>
+</main>
+<footer class="footer"><div class="wrap">© 청년지퍼백공장 · <a href="./">홈페이지로 돌아가기</a>
+<div class="biz-info"><span>상호 청년지퍼백공장</span><span>대표 김진우</span><span>사업자등록번호 774-02-01517</span><span>경기도 부천시 소사로177번길</span><span>전화 <a href="tel:01030577644">010-3057-7644</a></span><span>이메일 <a href="mailto:ceo@zipperbag.net">ceo@zipperbag.net</a></span></div>
+</div></footer>
+<script>
+(function () {
+  var boxes = document.querySelectorAll('details.qa');
+  var open = document.getElementById('open-all');
+  var close = document.getElementById('close-all');
+  if (open) open.addEventListener('click', function () {
+    boxes.forEach(function (d) { d.open = true; });
+  });
+  if (close) close.addEventListener('click', function () {
+    boxes.forEach(function (d) { d.open = false; });
+  });
+})();
+</script>
+</body>
+</html>

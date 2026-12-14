@@ -65,7 +65,7 @@ def main() -> None:
     today = datetime.now(KST).strftime("%Y-%m-%d")
     old = previous_pubdates()
     items = []
-    files = ["apparel-zipperbag.html", "size-calculator.html", "artwork-guide.html"] + sorted(
+    files = ["apparel-zipperbag.html", "size-calculator.html", "artwork-guide.html", "faq.html", "process.html"] + sorted(
         Path(p).name for p in glob.glob(str(ROOT / "journal-*.html"))
     )
     for name in files:
