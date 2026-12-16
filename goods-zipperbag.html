@@ -15,11 +15,11 @@
 <meta property="og:site_name" content="청년지퍼백공장">
 <meta property="og:title" content="굿즈 지퍼백 제작·인쇄 | 포토카드·키링 폴리백 - 청년지퍼백공장">
 <meta property="og:description" content="아이돌·캐릭터·플리마켓 굿즈 포장용 지퍼폴리백을 포토카드·키링 규격으로 맞춤 제작하고 로고를 인쇄합니다. 견적은 규격과 수량으로 안내합니다.">
-<meta property="og:image" content="https://www.zipperbag.net/apparel-photos/print-bold-005t-35x45.jpg">
-<meta property="og:image:alt" content="굵은 검정 레터링을 전면에 인쇄한 35×45cm 투명 LDPE 지퍼백 실물 사진.">
+<meta property="og:image" content="https://www.zipperbag.net/hero_rolls_final.jpg">
+<meta property="og:image:alt" content="지퍼백 원단 롤이 쌓인 청년지퍼백공장 작업 현장">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="apparel-photos/print-bold-005t-35x45.jpg">
+<meta name="twitter:image" content="https://www.zipperbag.net/hero_rolls_final.jpg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -86,7 +86,7 @@
       "breadcrumb": { "@id": "https://www.zipperbag.net/goods-zipperbag.html#breadcrumb" },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://www.zipperbag.net/apparel-photos/print-bold-005t-35x45.jpg"
+        "url": "https://www.zipperbag.net/hero_rolls_final.jpg"
       }
     },
     {
@@ -134,8 +134,7 @@
       },
       "areaServed": "KR",
       "image": [
-        "https://www.zipperbag.net/apparel-photos/print-bold-005t-35x45.jpg",
-        "https://www.zipperbag.net/apparel-photos/print-white-three-sizes.jpg"
+        "https://www.zipperbag.net/hero_rolls_final.jpg"
       ],
       "category": "포장재 > 지퍼백 > 인쇄 지퍼백",
       "audience": {
@@ -338,7 +337,7 @@ a{color:var(--blue)}
 .hero-grid{display:grid;gap:30px}
 @media (min-width:900px){
   .hero .wrap{padding-top:56px;padding-bottom:48px}
-  .hero-grid{grid-template-columns:1.02fr .98fr;gap:52px;align-items:end}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:0;align-items:start}
 }
 h1{
   font-size:clamp(30px,8vw,52px);line-height:1.16;letter-spacing:-.048em;
@@ -349,7 +348,7 @@ h1 em{font-style:normal;color:var(--blue)}
 .hero-note{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--ink-3);margin:18px 0 0;text-transform:uppercase}
 
 /* spec rail */
-.spec-rail{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-2);margin:0;padding:0}
+.spec-rail{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-2);margin:24px 0 0;padding:0}
 @media (min-width:760px){.spec-rail{grid-template-columns:repeat(6,1fr)}}
 .spec-rail > div{padding:14px 12px 16px;border-bottom:1px solid var(--line)}
 .spec-rail > div:nth-child(odd){padding-left:0}
@@ -391,16 +390,6 @@ h2{font-size:clamp(21px,5.4vw,29px);line-height:1.32;letter-spacing:-.042em;font
 .spec-table .v{font-family:var(--mono);font-size:13.5px;letter-spacing:0;color:var(--ink);display:block;line-height:1.55}
 .spec-table small{display:block;color:var(--ink-3);font-size:13px;line-height:1.6;margin-top:4px}
 
-/* photo figures */
-figure{margin:0}
-.ph{border:1px solid var(--line-2);background:var(--paper)}
-.ph img{width:100%}
-.ph figcaption{border-top:1px solid var(--line);padding:11px 14px 13px}
-.ph .spec{font-family:var(--mono);font-size:10px;letter-spacing:.09em;color:var(--blue);text-transform:uppercase;margin:0}
-.ph .desc{font-size:13.5px;color:var(--ink-2);margin:6px 0 0;line-height:1.62}
-.ph-pair{display:grid;gap:16px}
-@media (min-width:640px){.ph-pair{grid-template-columns:1fr 1fr}}
-@media (min-width:760px){.ph.portrait{max-width:440px}}
 
 /* thickness */
 .thick{border-top:1px solid var(--line-2);margin-top:22px}
@@ -554,13 +543,7 @@ figure{margin:0}
 .relg-d{display:block;margin:5px 0 0;font-size:12.5px;line-height:1.62;color:#5d645e;word-break:keep-all;overflow-wrap:anywhere}
 @media (max-width:620px){.relg{margin-top:34px;padding-top:26px}.relg-a{padding:14px 14px 15px}}
 </style>
-<style>
-/* 세로 사진을 쓰는 업종 페이지에서 히어로 좌우 시작선을 맞춥니다. */
-@media (min-width:900px){
-  .hero-grid{align-items:start}
-  .hero .wrap{padding-top:44px;padding-bottom:44px}
-}
-</style></head>
+</head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
 
@@ -598,14 +581,6 @@ figure{margin:0}
           <p class="hero-note">아이돌·캐릭터·플리마켓 굿즈 전용 · MOQ 3,000</p>
         </div>
 
-        <figure class="ph" style="max-width:340px;margin-left:auto">
-          <img src="apparel-photos/print-bold-005t-35x45.jpg" width="900" height="1200"
-               alt="굵은 검정 레터링과 한글 문구를 전면에 인쇄한 35×45cm 투명 LDPE 지퍼백 실물 사진. 0.05t 원단에 1도 블랙 동판인쇄, 5,000장 제작 사례.">
-          <figcaption>
-            <p class="spec">35×45cm · 1도 블랙</p>
-            <p class="desc">굵은 레터링을 크게 넣은 예. 의류 굿즈를 담는 큰 규격에서는 인쇄가 크게 보이는 편이 낫습니다.</p>
-          </figcaption>
-        </figure>
       </div>
 
       <dl class="spec-rail">
@@ -698,14 +673,6 @@ figure{margin:0}
           <div><dt>주의</dt><dd>규격을 바꾸면 동판을 새로 만들어야 합니다.</dd></div>
         </dl>
 
-        <figure class="ph portrait">
-          <img src="apparel-photos/print-white-three-sizes.jpg" width="900" height="1200" loading="lazy"
-               alt="같은 디자인을 세 규격으로 만든 투명 LDPE 지퍼백 실물 사진. 흰색 1도로 로고와 원형 문구, 하단 주소를 인쇄했고 각 규격 3,000장을 제작했다.">
-          <figcaption>
-            <p class="spec">세 규격 · 0.08t · 1도 화이트 · 각 3,000장</p>
-            <p class="desc">한 디자인을 상품별 규격으로 나눠 만든 예. 규격이 늘면 동판도 규격마다 준비합니다.</p>
-          </figcaption>
-        </figure>
 
         <div class="diagram-wrap">
           <svg class="diagram" viewBox="0 0 420 260" role="img" aria-label="규격 수에 따른 동판 구성 도해" aria-describedby="multiDesc">

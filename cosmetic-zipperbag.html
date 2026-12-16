@@ -15,11 +15,11 @@
 <meta property="og:site_name" content="청년지퍼백공장">
 <meta property="og:title" content="화장품 지퍼백 제작·인쇄 | 미니 규격 폴리백 - 청년지퍼백공장">
 <meta property="og:description" content="화장품·샘플 키트 포장용 미니 규격 지퍼폴리백을 맞춤 제작하고 로고를 인쇄합니다. 규격과 수량을 보내면 견적을 안내합니다.">
-<meta property="og:image" content="https://www.zipperbag.net/apparel-photos/print-closeup-black.jpg">
-<meta property="og:image:alt" content="투명 LDPE 지퍼백에 검정 1도로 인쇄된 로고와 문구를 가까이에서 찍은 실물 사진">
+<meta property="og:image" content="https://www.zipperbag.net/hero_rolls_final.jpg">
+<meta property="og:image:alt" content="지퍼백 원단 롤이 쌓인 청년지퍼백공장 작업 현장">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="apparel-photos/print-closeup-black.jpg">
+<meta name="twitter:image" content="https://www.zipperbag.net/hero_rolls_final.jpg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -86,7 +86,7 @@
       "breadcrumb": { "@id": "https://www.zipperbag.net/cosmetic-zipperbag.html#breadcrumb" },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://www.zipperbag.net/apparel-photos/print-closeup-black.jpg"
+        "url": "https://www.zipperbag.net/hero_rolls_final.jpg"
       }
     },
     {
@@ -134,7 +134,7 @@
       },
       "areaServed": "KR",
       "image": [
-        "https://www.zipperbag.net/apparel-photos/print-closeup-black.jpg"
+        "https://www.zipperbag.net/hero_rolls_final.jpg"
       ],
       "category": "포장재 > 지퍼백 > 인쇄 지퍼백",
       "audience": {
@@ -337,7 +337,7 @@ a{color:var(--blue)}
 .hero-grid{display:grid;gap:30px}
 @media (min-width:900px){
   .hero .wrap{padding-top:56px;padding-bottom:48px}
-  .hero-grid{grid-template-columns:1.02fr .98fr;gap:52px;align-items:end}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:0;align-items:start}
 }
 h1{
   font-size:clamp(30px,8vw,52px);line-height:1.16;letter-spacing:-.048em;
@@ -348,7 +348,7 @@ h1 em{font-style:normal;color:var(--blue)}
 .hero-note{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--ink-3);margin:18px 0 0;text-transform:uppercase}
 
 /* spec rail */
-.spec-rail{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-2);margin:0;padding:0}
+.spec-rail{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-2);margin:24px 0 0;padding:0}
 @media (min-width:760px){.spec-rail{grid-template-columns:repeat(6,1fr)}}
 .spec-rail > div{padding:14px 12px 16px;border-bottom:1px solid var(--line)}
 .spec-rail > div:nth-child(odd){padding-left:0}
@@ -390,16 +390,6 @@ h2{font-size:clamp(21px,5.4vw,29px);line-height:1.32;letter-spacing:-.042em;font
 .spec-table .v{font-family:var(--mono);font-size:13.5px;letter-spacing:0;color:var(--ink);display:block;line-height:1.55}
 .spec-table small{display:block;color:var(--ink-3);font-size:13px;line-height:1.6;margin-top:4px}
 
-/* photo figures */
-figure{margin:0}
-.ph{border:1px solid var(--line-2);background:var(--paper)}
-.ph img{width:100%}
-.ph figcaption{border-top:1px solid var(--line);padding:11px 14px 13px}
-.ph .spec{font-family:var(--mono);font-size:10px;letter-spacing:.09em;color:var(--blue);text-transform:uppercase;margin:0}
-.ph .desc{font-size:13.5px;color:var(--ink-2);margin:6px 0 0;line-height:1.62}
-.ph-pair{display:grid;gap:16px}
-@media (min-width:640px){.ph-pair{grid-template-columns:1fr 1fr}}
-@media (min-width:760px){.ph.portrait{max-width:440px}}
 
 /* thickness */
 .thick{border-top:1px solid var(--line-2);margin-top:22px}
@@ -553,13 +543,7 @@ figure{margin:0}
 .relg-d{display:block;margin:5px 0 0;font-size:12.5px;line-height:1.62;color:#5d645e;word-break:keep-all;overflow-wrap:anywhere}
 @media (max-width:620px){.relg{margin-top:34px;padding-top:26px}.relg-a{padding:14px 14px 15px}}
 </style>
-<style>
-/* 세로 사진을 쓰는 업종 페이지에서 히어로 좌우 시작선을 맞춥니다. */
-@media (min-width:900px){
-  .hero-grid{align-items:start}
-  .hero .wrap{padding-top:44px;padding-bottom:44px}
-}
-</style></head>
+</head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
 
@@ -597,14 +581,6 @@ figure{margin:0}
           <p class="hero-note">화장품·뷰티·파우치 브랜드 전용 · MOQ 3,000</p>
         </div>
 
-        <figure class="ph" style="max-width:320px;margin-left:auto">
-          <img src="apparel-photos/print-closeup-black.jpg" width="900" height="1200"
-               alt="투명 LDPE 지퍼백에 검정 1도로 인쇄된 로고와 문구, 하단 주소를 가까이에서 찍은 실물 사진. 얇은 획까지 끊김 없이 인쇄되어 있다.">
-          <figcaption>
-            <p class="spec">1도 블랙 · 확대</p>
-            <p class="desc">작은 봉투에서는 인쇄 면적이 좁습니다. 로고 하나와 짧은 문구로 정리하면 한 색으로도 충분히 읽힙니다.</p>
-          </figcaption>
-        </figure>
       </div>
 
       <dl class="spec-rail">
@@ -904,14 +880,6 @@ figure{margin:0}
           <div><dt>표시사항</dt><dd>라벨·스티커로 분리. 봉투 인쇄로 대체하지 않습니다.</dd></div>
         </dl>
 
-        <figure class="ph portrait">
-          <img src="apparel-photos/print-care-label-35x43.jpg" width="1100" height="1467" loading="lazy"
-               alt="작은 글자와 기호가 검정 1도로 인쇄된 투명 지퍼백 실물 사진. 35×43cm, 0.1t, 1도 블랙, 7,000장 제작 사례.">
-          <figcaption>
-            <p class="spec">35×43cm · 0.1t · 1도 블랙</p>
-            <p class="desc">글자가 많은 내용을 인쇄한 예. 이 정도 양은 큰 봉투에서도 빽빽합니다. 작은 봉투라면 라벨로 나누는 편이 낫습니다.</p>
-          </figcaption>
-        </figure>
       </div>
     </div>
   </section>

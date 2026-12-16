@@ -15,11 +15,11 @@
 <meta property="og:site_name" content="청년지퍼백공장">
 <meta property="og:title" content="니트·맨투맨 지퍼백 제작·인쇄 | 부피 큰 의류 폴리백 - 청년지퍼백공장">
 <meta property="og:description" content="니트·맨투맨·아우터처럼 부피 큰 의류 포장용 지퍼폴리백을 맞춤 제작하고 로고를 인쇄합니다. 규격과 수량을 보내면 견적을 안내합니다.">
-<meta property="og:image" content="https://www.zipperbag.net/apparel-photos/case-tshirt-in-bag.jpg">
-<meta property="og:image:alt" content="접은 옷을 넣은 맑은 투명 LDPE 인쇄 지퍼백 실물 사진. 검정 1도로 브랜드 문구가 인쇄되어 있다.">
+<meta property="og:image" content="https://www.zipperbag.net/hero_rolls_final.jpg">
+<meta property="og:image:alt" content="지퍼백 원단 롤이 쌓인 청년지퍼백공장 작업 현장">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="apparel-photos/case-tshirt-in-bag.jpg">
+<meta name="twitter:image" content="https://www.zipperbag.net/hero_rolls_final.jpg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -86,7 +86,7 @@
       "breadcrumb": { "@id": "https://www.zipperbag.net/knit-zipperbag.html#breadcrumb" },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://www.zipperbag.net/apparel-photos/case-tshirt-in-bag.jpg"
+        "url": "https://www.zipperbag.net/hero_rolls_final.jpg"
       }
     },
     {
@@ -134,9 +134,7 @@
       },
       "areaServed": "KR",
       "image": [
-        "https://www.zipperbag.net/apparel-photos/case-tshirt-in-bag.jpg",
-        "https://www.zipperbag.net/apparel-photos/hole-top-right-25x30.jpg",
-        "https://www.zipperbag.net/apparel-photos/print-bold-005t-35x45.jpg"
+        "https://www.zipperbag.net/hero_rolls_final.jpg"
       ],
       "category": "포장재 > 지퍼백 > 인쇄 지퍼백",
       "audience": {
@@ -339,7 +337,7 @@ a{color:var(--blue)}
 .hero-grid{display:grid;gap:30px}
 @media (min-width:900px){
   .hero .wrap{padding-top:56px;padding-bottom:48px}
-  .hero-grid{grid-template-columns:1.02fr .98fr;gap:52px;align-items:end}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:0;align-items:start}
 }
 h1{
   font-size:clamp(30px,8vw,52px);line-height:1.16;letter-spacing:-.048em;
@@ -350,7 +348,7 @@ h1 em{font-style:normal;color:var(--blue)}
 .hero-note{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--ink-3);margin:18px 0 0;text-transform:uppercase}
 
 /* spec rail */
-.spec-rail{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-2);margin:0;padding:0}
+.spec-rail{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-2);margin:24px 0 0;padding:0}
 @media (min-width:760px){.spec-rail{grid-template-columns:repeat(6,1fr)}}
 .spec-rail > div{padding:14px 12px 16px;border-bottom:1px solid var(--line)}
 .spec-rail > div:nth-child(odd){padding-left:0}
@@ -392,16 +390,6 @@ h2{font-size:clamp(21px,5.4vw,29px);line-height:1.32;letter-spacing:-.042em;font
 .spec-table .v{font-family:var(--mono);font-size:13.5px;letter-spacing:0;color:var(--ink);display:block;line-height:1.55}
 .spec-table small{display:block;color:var(--ink-3);font-size:13px;line-height:1.6;margin-top:4px}
 
-/* photo figures */
-figure{margin:0}
-.ph{border:1px solid var(--line-2);background:var(--paper)}
-.ph img{width:100%}
-.ph figcaption{border-top:1px solid var(--line);padding:11px 14px 13px}
-.ph .spec{font-family:var(--mono);font-size:10px;letter-spacing:.09em;color:var(--blue);text-transform:uppercase;margin:0}
-.ph .desc{font-size:13.5px;color:var(--ink-2);margin:6px 0 0;line-height:1.62}
-.ph-pair{display:grid;gap:16px}
-@media (min-width:640px){.ph-pair{grid-template-columns:1fr 1fr}}
-@media (min-width:760px){.ph.portrait{max-width:440px}}
 
 /* thickness */
 .thick{border-top:1px solid var(--line-2);margin-top:22px}
@@ -555,13 +543,7 @@ figure{margin:0}
 .relg-d{display:block;margin:5px 0 0;font-size:12.5px;line-height:1.62;color:#5d645e;word-break:keep-all;overflow-wrap:anywhere}
 @media (max-width:620px){.relg{margin-top:34px;padding-top:26px}.relg-a{padding:14px 14px 15px}}
 </style>
-<style>
-/* 세로 사진을 쓰는 업종 페이지에서 히어로 좌우 시작선을 맞춥니다. */
-@media (min-width:900px){
-  .hero-grid{align-items:start}
-  .hero .wrap{padding-top:44px;padding-bottom:44px}
-}
-</style></head>
+</head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
 
@@ -599,14 +581,6 @@ figure{margin:0}
           <p class="hero-note">니트·맨투맨·아우터 브랜드 전용 · MOQ 3,000</p>
         </div>
 
-        <figure class="ph">
-          <img src="apparel-photos/case-tshirt-in-bag.jpg" width="1500" height="1125"
-               alt="접은 옷을 넣은 맑은 투명 LDPE 인쇄 지퍼백 실물 사진. 검정 1도로 브랜드 레터링과 안내 문구가 인쇄되어 있고, 원단이 투명해 안에 든 옷의 색이 그대로 보인다.">
-          <figcaption>
-            <p class="spec">IN USE · 의류 포장</p>
-            <p class="desc">접은 옷을 넣은 모습. 니트와 맨투맨도 같은 방식으로 접어 넣고, 봉투 안에 남는 공기는 상단 타공으로 뺍니다.</p>
-          </figcaption>
-        </figure>
       </div>
 
       <dl class="spec-rail">
@@ -751,14 +725,6 @@ figure{margin:0}
           어느 쪽이든 장기 보관에는 방습제를 함께 쓰는 편이 안전합니다.
         </p>
 
-        <figure class="ph portrait">
-          <img src="apparel-photos/hole-top-right-25x30.jpg" width="900" height="1200" loading="lazy"
-               alt="25×30cm 투명 지퍼백의 상단 오른쪽, 지퍼 선 아래 원단에 뚫린 타공 구멍을 손과 함께 보여주는 실물 사진. 흰색 1도로 인쇄된 문구가 보이고 0.1t 원단의 두께감이 손과 비교된다.">
-          <figcaption>
-            <p class="spec">25×30cm · 0.1t · 1도 화이트 · 타공</p>
-            <p class="desc">상단 우측, 지퍼 선 아래에 뚫린 구멍. 손을 옆에 두면 규격과 원단 두께를 함께 가늠할 수 있습니다.</p>
-          </figcaption>
-        </figure>
 
         <div class="diagram-wrap">
           <svg class="diagram" viewBox="0 0 420 250" role="img" aria-label="타공으로 공기를 빼는 순서 도해" aria-describedby="airDesc">
@@ -943,14 +909,6 @@ figure{margin:0}
           </div>
         </div>
 
-        <figure class="ph portrait">
-          <img src="apparel-photos/print-bold-005t-35x45.jpg" width="900" height="1200" loading="lazy"
-               alt="굵은 검정 레터링과 한글 문구를 전면에 인쇄한 35×45cm 투명 LDPE 지퍼백 실물 사진. 0.05t 원단에 1도 블랙 동판인쇄, 5,000장 제작 사례.">
-          <figcaption>
-            <p class="spec">35×45cm · 0.05t · 1도 블랙 · 5,000장</p>
-            <p class="desc">그래픽이 큰 디자인이 들어간 35×45cm. 두께보다 인쇄 면적과 옷의 부피를 먼저 보고 규격을 잡습니다.</p>
-          </figcaption>
-        </figure>
       </div>
     </div>
   </section>
