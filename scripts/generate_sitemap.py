@@ -7,6 +7,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://www.zipperbag.net"
 EXCLUDE = {"404.html"}
+EXCLUDE_DIRS = {"apparel-formula"}
 ET.register_namespace("", "http://www.sitemaps.org/schemas/sitemap/0.9")
 namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 urlset = ET.Element(namespace + "urlset")
@@ -28,6 +29,7 @@ pages = sorted(
     (p for p in ROOT.rglob("*.html")
      if ".git" not in p.parts and ".github" not in p.parts
      and not any(part.startswith("_") for part in p.relative_to(ROOT).parts)
+     and p.relative_to(ROOT).parts[0] not in EXCLUDE_DIRS
      and p.name not in EXCLUDE),
     key=lambda p: (p.relative_to(ROOT).as_posix() != "index.html", p.relative_to(ROOT).as_posix())
 )
